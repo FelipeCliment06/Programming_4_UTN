@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Extraterrestres</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Gestor de Extraterrestres 👾</h1>
+    </header>
+
+    <main>
+        <section id="lista-extraterrestres">
+            <h2>Lista de Extraterrestres</h2>
+            <div id="contenedor-datos">
+                <p>Cargando datos...</p>
+                <!-- <article class="tarjeta-extraterrestre">
+                    <div class="datos-extraterrestre">
+                        <h3>{{nombre}}</h3>
+                        <p><strong>Planeta:</strong> {{planeta}}</p>
+                        <p><strong>Nivel de Poder:</strong> {{nivelPoder}}</p>
+                    </div>
+                    <div class="acciones-tarjeta">
+                        <button class="editar">Editar</button>
+                        <button class="eliminar">Eliminar</button>
+                    </div>
+                </article> -->
+            </div>
+        </section>
+
+        <section id="formulario-gestion">
+            <h2>Añadir / Editar Extraterrestre</h2>
+            <form id="formulario-extraterrestre">
+                <div class="campo-formulario">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="Nombre" required>
+                </div>
+                <div class="campo-formulario">
+                    <label for="planeta">Planeta:</label>
+                    <input type="text" id="planeta" name="Planeta" required>
+                </div>
+                <div class="campo-formulario">
+                    <label for="nivelPoder">Nivel de Poder:</label>
+                    <input type="number" id="nivelPoder" name="Nivel de Poder" min="0" required>
+                </div>
+
+                <div class="acciones-formulario">
+                    <button type="submit">Guardar</button>
+                    <button type="reset">Limpiar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Gestor de Entidades</p>
+    </footer>
+
+</body>
+
+</html>

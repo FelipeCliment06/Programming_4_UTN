@@ -1,0 +1,21 @@
+header{
+    background-color: blue;
+    height: 10vh;
+    
+}
+
+ul{
+    display: flex;
+    justify-content: flex-end;
+    line-height: 10vh;
+    
+}
+
+a{
+    text-decoration: none;
+    color: #eee;
+}
+li{
+    list-style: none;
+    padding: 10px;
+}

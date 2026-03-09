@@ -1,0 +1,31 @@
+/* -- Estilos de la tabla de productos -- */
+
+table {
+    border-collapse: collapse;
+    margin: 4% auto;
+    width: 80%;
+    user-select: none;
+    box-shadow: 0 0 45px 0 #0007;
+}
+
+th,
+td {
+    text-align: center;
+    border: solid 2px;
+    padding: 2px 4px;
+
+}
+
+tbody tr:nth-child(odd) {
+    background-color: var(--background-highlight-color);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--background-contrast-color);
+}
+
+tbody .material-symbols-outlined {
+    cursor: pointer;
+}
+
+/* -- Fin estilos de la tabla de productos -- */

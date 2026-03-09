@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Felipe_climent</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#cuchillos-catalogo">Nuestros cuchillos</a></li>
+                <li><a href="#agregar-cuchillo">Agregar cuchillo</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h1>GESTOR DE CUCHILLOS</h1>
+    <main>
+        
+        <section class="cuchillos-catalogo" id="cuchillos-catalogo">
+            <h2>Catalogo de Cuchillos: </h2>
+            <div class="contenedor-datos" id="contenedor-datos">
+                
+            </div>
+        </section>
+
+        <section class="agregar-cuchillo" id="agregar-cuchillo">
+            <h2>Agregar-cuchillo</h2>
+            <form class="formulario-cuchillo" id="formulario-cuchillo">
+
+                <input type="hidden" id="idCuchillo">
+                <div class="campo-cuchillo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" name="nombre" id="nombre" minlength="3" required>
+                </div>
+                <div class="campo-cuchillo">
+                    <label for="tipo">Tipo:</label>
+                    <select name="tipo" id="tipo" required>
+                        <option value="">Escoja el tipo de cuchillo</option>
+                        <option value="de Chef">de Chef</option>
+                        <option value="Deshuesador">Deshuesador</option>
+                        <option value="Fileteador">Fileteador</option>
+                        <option value="Mondador">Mondador</option>
+                        <option value="de Pan">de Pan</option>
+                        <option value="Santoku">Santoku</option>
+                        <option value="para Vegetales">para Vegetales</option>
+                    </select>
+                </div>
+                <div class="campo-cuchillo">
+                    <label for="largoHoja">Largo hoja:</label>
+                    <input type="number" name="largoHoja" id="largoHoja" min="5" max="30" required>
+                </div>
+                <div class="campo-cuchillo">
+                    <label for="largoTotal">Largo total:</label>
+                    <input type="number" name="largoTotal" id="largoTotal" min="10" max="45" required>
+                </div>
+                <div class="acciones-formulario">
+                    <button type="submit">guardar</button>
+                    <button type="reset">limpiar</button>
+
+                </div>
+
+
+            </form>
+
+        </section>
+
+    </main>
+    <footer>
+        <p>Felipe_climent | parcial progra 4</p>
+    </footer>
+
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

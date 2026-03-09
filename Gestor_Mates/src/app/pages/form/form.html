@@ -1,0 +1,57 @@
+<h2>{{hasId?"Editar Mate": "Agregar Mate"}}</h2>
+
+    <form [formGroup]="form" (ngSubmit)="handleSubmit()">
+
+        <div class="formField">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" formControlName="nombre">
+            @if (nombre.hasError('required') && (touched||dirty)) {
+                <p>*El nombre es requerido</p>
+            }
+        </div>
+    
+        <div class="formField">
+            <label for="modelo">Modelo:</label>
+            <input type="text" id="modelo" formControlName="modelo">
+            @if (modelo.hasError('required')&& (touched||dirty)) {
+                <p>*el modelo es requerido</p>
+            }
+        </div>
+    
+        <div class="formField">
+            <label for="material">Material:</label>
+            <select name="material" id="material" formControlName="material">
+                <option value="" selected disabled>--Seleccione el material</option>
+                @for (material of materiales; track $index) {
+                    <option [value]="material">{{material}}</option>
+                }
+                
+            </select>
+        </div>
+    
+        <div class="formField">
+            <label for="precio">Precio:</label>
+            <input type="number" id="precio" formControlName="precio">
+            @if (touched||dirty) {
+                @if (precio.hasError('required')) {
+                    <p>*el precio es requerido</p>
+                }
+                @else if (precio.hasError('min')) {
+                    <p>*el precio minimo es 1000</p>
+                }
+            }
+        </div>
+
+        <div class="formField">
+            <label for="descrpcion">Descripcion:</label>
+            <textarea name="descrpcion" id="descrpcion" formControlName="descripcion"></textarea>
+        </div>
+
+        <div>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpiar</button>
+        </div>
+
+    </form>
+
+

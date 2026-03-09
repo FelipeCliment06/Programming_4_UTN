@@ -1,0 +1,25 @@
+{
+  "productos": [
+    {
+      "id": "1",
+      "name": "termo",
+      "stock": 5,
+      "category": "Hogar",
+      "price": 2000
+    },
+    {
+      "id": "6898",
+      "name": "notebook",
+      "stock": 8,
+      "category": "Hogar",
+      "price": 126
+    },
+    {
+      "id": "fa57",
+      "name": "",
+      "stock": 0,
+      "category": "",
+      "price": 0
+    }
+  ]
+}

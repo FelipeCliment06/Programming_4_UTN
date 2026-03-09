@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Formulario de Contacto</h1>
+    <main>
+        <form autocomplete="off" >
+            <fieldset>
+                <legend>Agregar un producto </legend>
+                <label for="nombre">Nombre del producto</label>
+                <input type="text" placeholder="Pan de molde" required minlength="3" id="nombre">
+                <label for="precio">Precio</label>
+                <input type="number" name="precio" id="precio" placeholder="3200.00" required>
+                <label for="categoria">Categoria</label>
+                <select name="categoria" id="categoria">
+                    <option value="">--Elija una categoría--</option>
+                    <option value="cuarterio-dulce">Cuarterío dulce</option>
+                    <option value="cuarterio-salado">Cuarterío salado</option>
+                    <option value="facturas">Facturas</option>
+                    <option value="panaderia">Panadería</option>
+                    <option value="postres">Postres</option>
+                    <option value="sandwicheria">Sandwichería</option>
+                    <option value="lunch">Servicio de lunch</option>
+                </select>
+                <div>
+                    <label class="checkbox-celiacos" for="apto-celiacos">Apto para celiacos</label>
+                    <input class="checkbox-celiacos" type="checkbox" name="apto-celiacos" id="apto-celiacos">
+                </div>
+                <div class="botones">
+                    <button type="reset">borrar</button>
+                    <button type="submit">enviar</button>
+                    
+                </div>
+            </fieldset>
+        </form>
+    </main>
+
+</body>
+</html>

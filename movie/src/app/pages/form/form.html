@@ -1,0 +1,26 @@
+<form [formGroup]="movieForm" (submit)="manejarEnvio()">
+    <fieldset>
+        <label for="name">Nombre: </label>
+        <input type="text" id="name" placeholder="Ingrese el nombre aquí..." formControlName="name">
+        @if (name.invalid && name.touched) {
+            <p>* El nombre es obligatorio</p>
+        }
+    </fieldset>
+    <fieldset>
+        <label for="duration">Duracion:  </label>
+        <input type="number" id="duration" placeholder="Ingrese la duracion aquí..." formControlName="duration">
+        @if (duration.hasError("required") && duration.touched) {
+            <p>* La duracion es obligatoria</p>
+        }@else if (duration.hasError("max")) {
+            <p>* La duracion no puede exeder 500 min</p>
+        }
+    </fieldset>
+    <fieldset>
+        <label for="director">Director:  </label>
+        <input type="text" id="director" placeholder="Ingrese el director aquí..." formControlName="director">
+        @if (director.invalid && name.touched) {
+            <p>* El campo director es obligatorio</p>
+        }
+    </fieldset>
+    <button [disabled]="movieForm.invalid">Enviar</button>
+</form>

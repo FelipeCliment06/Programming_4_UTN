@@ -1,0 +1,29 @@
+<h1>Nuestra Cartelera</h1>
+@let movies = this.movies();
+
+@if (movies) {
+    <table>
+        <thead>
+            <tr>
+                <td>Título</td>
+                <td>Duración</td>
+                <td>Género</td>
+                <td>Clasificación por edades</td>
+                <td>En cartelera</td>
+                <td>Detalles</td>
+            </tr>
+        </thead>
+        <tbody>
+            @for (movie of movies; track movie.id) {
+                <tr>
+                    <td>{{ movie.title }}</td>
+                    <td>{{ movie.duration }}</td>
+                    <td>{{ movie.genre }}</td>
+                    <td>{{ movie.ageRating }}</td>
+                    <td>{{ movie.onBillboard ? 'Sí' : 'No' }}</td>
+                    <td (click)="navigateToDetails(movie.id!)">Ver más</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

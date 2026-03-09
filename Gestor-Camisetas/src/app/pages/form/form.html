@@ -1,0 +1,33 @@
+<h2>Jersey form</h2>
+<h3>{{hasId? 'Editing Jersey':'Adding Jersey'}}</h3>
+
+<form [formGroup]="form" (ngSubmit)="handleSubmit()">
+
+    <div class="field-form">
+        <label for="team">Team:</label>
+        <input type="text" id="team" formControlName="team">
+    </div>
+    
+    <div>
+        <label for="year">Year</label>
+        <input type="number" id="year" formControlName="year">
+    </div>
+
+    <div>
+        @for (size of sizes; track $index) {
+            <label [for]="`size-${size}`">{{size}}</label>
+            <input type="radio" [id]="`size-${size}`" [value]="size" formControlName="size">
+        } 
+    </div>
+    
+    <div>
+        <label label for="price">Price:</label>
+        <input type="number" id="price" formControlName="price">
+    </div>
+
+    <div id="buttons">
+        <button type="submit">Send</button>
+        <button type="reset">Reset</button>
+    </div>
+
+</form>

@@ -1,0 +1,89 @@
+js<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Biblioteca</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="script.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Gestor de Biblioteca 📚</h1>
+    </header>
+
+    <main>
+        <section id="seccion-libros">
+            <h2>Catálogo de Libros</h2>
+            <div id="contenedor-libros">
+                <p>Cargando libros...</p>
+                
+                <!-- Ejemplo de libro disponible -->
+                <article class="tarjeta-libro disponible" data-id="{{id}}">
+                    <div class="datos-libro">
+                        <h3>{{titulo}}</h3>
+                        <p><strong>Autor:</strong> {{autor}}</p>
+                        <p><strong>Año de Publicación:</strong> {{publicadoEn}}</p>
+                    </div>
+                    <div class="acciones-tarjeta">
+                        <button class="editar">Editar</button>
+                        <button class="eliminar">Eliminar</button>
+                    </div>
+                </article>
+                
+                <!-- Ejemplo de libro no disponible -->
+                <article class="tarjeta-libro no-disponible" data-id="{{id}}">
+                    <div class="datos-libro">
+                        <h3>{{titulo}}</h3>
+                        <p><strong>Autor:</strong> {{autor}}</p>
+                        <p><strong>Año de Publicación:</strong> {{publicadoEn}}</p>
+                    </div>
+                    <div class="acciones-tarjeta">
+                        <button class="editar">Editar</button>
+                        <button class="eliminar">Eliminar</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="seccion-formulario">
+            <h2>Añadir o Editar Libro</h2>
+            <form id="formulario-libro">
+
+                <div class="campo">
+                    <label for="titulo">Título:</label>
+                    <input type="text" id="titulo" name="titulo" required>
+                </div>
+
+                <div class="campo">
+                    <label for="autor">Autor:</label>
+                    <input type="text" id="autor" name="autor" required>
+                </div>
+
+                <div class="campo">
+                    <label for="publicadoEn">Año de Publicación:</label>
+                    <input type="number" id="publicadoEn" name="publicadoEn" min="1000" max="2099" required>
+                </div>
+
+                <div class="campo-checkbox">
+                    <input type="checkbox" id="disponible" name="disponible">
+                    <label for="disponible">Disponible</label>
+                </div>
+
+                <div class="acciones-formulario">
+                    <button type="submit" id="btn-guardar">Guardar</button>
+                    <button type="reset" id="btn-limpiar">Limpiar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Biblioteca Digital</p>
+    </footer>
+</body>
+
+</html>

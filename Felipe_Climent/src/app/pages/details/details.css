@@ -1,0 +1,28 @@
+h2{
+    text-align: center;
+    padding: 20px;
+    color: wheat;
+}
+
+.container{
+    width: 50vw;
+    border: 1px solid;
+text-align: center;
+margin: auto;
+padding: 20px;
+}
+
+p,h3{
+    padding-bottom: 10px;
+}
+h3{
+    color: blue;
+}
+p{
+    color: aliceblue;
+}
+
+button{
+ margin: 10px;
+}
+

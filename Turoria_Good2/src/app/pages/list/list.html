@@ -1,0 +1,17 @@
+<h2>Lista de Equipos</h2>
+
+<ul>
+    @for (e of equipos; track $index) {
+        <li>
+            <p>nombre:</p>{{e.nombre}},
+            <p>nombre Tecnico</p>{{e.nombreTecnico}},
+            <p>año añoCreacion: </p>{{e.anioCreacion}}
+
+            <button id="details"[routerLink]="['/detail', e.id]">Detalles</button>
+            <button id="modificar" [routerLink]="['/edit', e.id]">Modificar</button>
+            <button id="delete" (click)="deleteE(e.id)">Eliminar</button>
+        </li>
+    }
+</ul>
+
+<button id="addTeam"[routerLink]="['/form']">AgregarEquipo</button>

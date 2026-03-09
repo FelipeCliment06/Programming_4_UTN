@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestión de Extraterrestres</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Base de Datos de Extraterrestres</h1>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Agregar / Editar Extraterrestre</h2>
+      <form id="alienForm">
+        <input type="hidden" id="alienId">
+        <label> 
+          Nombre:<input type="text" id="nombre" required></label>
+        <label>
+          Planeta:<input type="text" id="planeta" required>
+        </label>
+
+        <label>
+          Nivel de Poder:<input type="number" id="nivelPoder" required>
+        </label>
+        <button type="submit">Guardar</button>
+      </form>
+    </section>
+
+    <!-- Lista de extraterrestres -->
+    <section class="list-section">
+      <h2>Listado</h2>
+      <div id="aliensContainer" class="grid-container">
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Examen Simulacro – Desarrollo Web</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

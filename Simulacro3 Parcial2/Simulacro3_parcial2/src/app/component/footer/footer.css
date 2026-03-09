@@ -1,0 +1,11 @@
+footer{
+    height: 8vh;
+    background-color: black;
+
+}
+
+p{
+    text-align: center;
+    line-height: 8vh;
+    color: whitesmoke;
+}

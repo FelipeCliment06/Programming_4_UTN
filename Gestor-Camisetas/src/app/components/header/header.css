@@ -1,0 +1,31 @@
+header{
+    height: 10vh;
+    background-color: rgb(6, 0, 176);
+    
+
+}
+
+ul{
+    display: flex;
+    justify-content:space-around;
+    line-height: 10vh;
+
+}
+
+li{
+    list-style:none;
+
+}
+
+ a{
+    text-decoration: none;
+    color:whitesmoke;
+    font-size: 5vh;
+}
+
+a:hover{
+    text-decoration:underline;
+    
+} 
+
+

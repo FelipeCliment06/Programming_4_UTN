@@ -1,0 +1,46 @@
+<section id="body-list">
+
+    <h2>Product List!</h2>
+    <form >
+        
+        <label for=""></label>
+        <input type="text">
+
+        <button>Buscar</button>
+    </form>
+
+    <div id="list">
+
+        <table>
+            <thead>
+                <th>Name</th>
+                <th>Stock</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Details</th>
+                <th>Edit</th>
+                <th>Delete</th>
+            </thead>
+
+            <tbody>
+                @for (product of products; track $index) {
+                    <tr>
+                        <td>{{product.name}}</td>
+                        <td>{{product.stock}}</td>
+                        <td>{{product.category}}</td>
+                        <td>{{product.price}}</td>
+                        <td><button [routerLink]="['/details',product.id]">See more</button></td>
+                        <td><button [routerLink]="['/edit',product.id]">Edit</button></td>
+                        <td><button (click)="deleteProduct(product.id)">Delete</button></td>
+
+
+                    </tr>
+                }
+            </tbody>
+
+            
+        </table>
+
+    </div>
+</section>
+

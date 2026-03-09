@@ -1,0 +1,57 @@
+form{
+    width: 80vw;
+    border: 2px solid;
+    margin: auto;
+    margin-top: 10vh;
+    display: flex;
+    flex-direction: column;
+    color: whitesmoke;
+}
+h2{
+    text-align: center;
+    padding: 20px;
+}
+
+.campoForm{
+    padding-left: 40px;
+}
+
+label, input,select{
+    width: 90%;
+    margin-bottom: 10px;
+
+
+}
+
+.checkbox{
+    display: inline-block;
+
+}
+input[type="checkbox"]{
+    width: 20px;
+    margin:10px;
+}
+
+.textarea{
+    display: flex;
+    flex-direction: column;
+
+}
+textarea{
+    max-width: 90%;
+}
+
+.botones{
+    display: flex;
+justify-content: center;    
+    gap: 20px;
+    margin: 20px;
+
+}
+
+button{
+    width: 40%;
+
+
+}
+

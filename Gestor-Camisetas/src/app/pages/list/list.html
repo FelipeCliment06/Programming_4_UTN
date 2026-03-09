@@ -1,0 +1,25 @@
+<section>
+
+    <h2>Jersey's Store</h2>
+
+    <ul>
+        @for (jersey of jerseys; track $index) {
+            <li>
+                <p>Team: {{jersey.team}}</p>
+                <p>Year: {{jersey.year}}</p>
+                <p>Size: {{jersey.size}}</p>
+                <p>Price: {{jersey.price}}</p>
+
+                <div id="buttons">
+                    <button [routerLink]="['/details',jersey.id]">See more</button>
+                    <button [routerLink]="['/edit',jersey.id]">Edit</button>
+                    <button (click)="deleteJersey(jersey.id)">Delete</button>
+
+                </div>
+            </li>
+            
+            
+        }
+    </ul>
+
+</section>

@@ -1,0 +1,19 @@
+@if(rutina){
+
+    <h2>Rutina de {{rutina.type}}</h2>
+    
+    <div class="container">
+        <h3>{{rutina.customer}}</h3>
+        <p>{{rutina.isGroupSession?'Sesión de entrenamiento grupal':'Sesión de entrenamiento individual'}}</p>
+        <p>Tipo de entrenamiento: {{rutina.type}}</p>
+        <p>Duracion: {{rutina.duration}}</p>
+        <p>Nivel de entrenamiento: {{rutina.skillLevel}}</p>
+        <p>{{rutina.notes}}</p>
+        <div class="botones">
+            <button [routerLink]="['/edit',rutina.id]">EDITAR</button>
+            <button (click)="deleteRutina(rutina.id)">BORRAR</button>
+        </div>
+    </div>
+
+}
+

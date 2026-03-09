@@ -1,0 +1,24 @@
+header{
+    height: 10vh;
+    background: linear-gradient( to left, red, black);
+
+}
+
+ul{
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+
+}
+
+a{
+    padding: 10px;
+    line-height: 10vh;
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+    font-size: larger;
+}
+a:hover{
+    text-decoration: underline;
+}

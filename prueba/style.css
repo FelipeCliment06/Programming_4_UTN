@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background-color: lightgray;
+    font-family: sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header, footer{
+    background-color: #303a69;
+    color: #eee;
+    text-align: center;
+    padding: 15px;
+}
+
+main{
+    display: flex;
+    flex:1 ;
+    gap: 30px;
+    padding: 30px;
+}
+
+
+section{
+    flex: 1;
+    background-color: #eee;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgb(125, 123, 123);
+    margin: 10px;
+}
+
+
+
+.tarjeta-extraterrestre{
+    background-color: white;
+    display: flex;
+    justify-content:space-between ;
+    padding: 10px;
+    border-radius: 8px;
+    border-left: 5px solid #303a69;
+    box-shadow: 0 0 5px #595a5c;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.acciones-tarjeta button{
+    margin-left: 10px;
+    padding: 15px;
+    border-radius: 50px;
+    
+    cursor:pointer;
+}
+
+
+.editar{
+    background-color: rgb(1, 252, 1);
+    color: green;
+    font-weight: bolder;
+    border: 4px solid green;
+    font-size: medium;
+}
+
+
+.eliminar {
+    background-color: #e74c3c;
+    color: black;
+    border: 4px solid brown; 
+    font-weight: bolder;
+    font-size: medium;
+}
+
+button:hover{
+    transform: translateY(3px);
+}
+
+.formulario-extraterrestre{
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-formulario{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.campo-formulario  label{
+padding: 10px;
+}
+
+input{
+    padding: 6px;
+    border-radius: 6px;
+    border-left: 4px solid ;
+}
+
+.botones{
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 15px;
+    
+}
+
+.botones button {
+    padding: 0.5rem 1rem;
+    border: 4px solid ;
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+    font-size: medium;
+    font-weight: bolder;
+}
+
+.botones button[type="submit"] {
+    background-color: #2ecc71;
+    border-color: #27ae60;
+}
+
+.botones button[type="reset"] {
+    background-color: #da0d0d;
+    border-color: #900202;
+}
+
+
+h2{
+    text-align: center;
+    text-decoration:underline;
+    
+}

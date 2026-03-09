@@ -1,0 +1,53 @@
+{
+  "productos": [
+    {
+      "id": "dd94",
+      "nombre": "Pan de molde",
+      "precio": "3200",
+      "categoria": "Panadería",
+      "aptoCeliacos": false
+    },
+    {
+      "id": "4669",
+      "nombre": "Vigilante",
+      "precio": "600",
+      "categoria": "Facturas",
+      "aptoCeliacos": false
+    },
+    {
+      "id": "1217",
+      "nombre": "Torta negra",
+      "precio": "600",
+      "categoria": "Facturas",
+      "aptoCeliacos": false
+    },
+    {
+      "id": "dab1",
+      "nombre": "Galletas integrales",
+      "precio": "4000",
+      "categoria": "Cuarterío dulce",
+      "aptoCeliacos": true
+    },
+    {
+      "id": "285a",
+      "nombre": "Chipá",
+      "precio": "4500",
+      "categoria": "Cuarterío salado",
+      "aptoCeliacos": true
+    },
+    {
+      "id": "6e04",
+      "nombre": "Sándwich de miga",
+      "precio": "2500",
+      "categoria": "Panadería",
+      "aptoCeliacos": false
+    },
+    {
+      "id": "08c6",
+      "nombre": "facturita",
+      "precio": "800.000",
+      "categoria": "Facturas",
+      "aptoCeliacos": false
+    }
+  ]
+}

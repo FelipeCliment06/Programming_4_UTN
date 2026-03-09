@@ -1,0 +1,18 @@
+{
+  "cuchillos": [
+    {
+      "id": "2a30",
+      "nombre": "knife",
+      "tipo": "Cocinero",
+      "largo_hoja": 14,
+      "largo_total": 21
+    },
+    {
+      "id": "f8e2",
+      "nombre": "tu wa ",
+      "tipo": "Cocinero",
+      "largo_hoja": 10,
+      "largo_total": 5
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+Diferencias entre el commit del 24 y del 27 de octubre
+
+ src/app/app.routes.ts                   |  5 ++++-
+ src/app/auth/auth-guard.ts              | 14 ++++++++++++++
+ src/app/movies/movie-form/movie-form.ts |  8 ++++++++
+ src/app/movies/unsaved-form-guard.ts    | 11 +++++++++++
+ 4 files changed, 37 insertions(+), 1 deletion(-)
+
+Mismas diferencias sin --stat
+
+diff --git a/src/app/app.routes.ts b/src/app/app.routes.ts
+index fa0a02b..1511c41 100644
+--- a/src/app/app.routes.ts
++++ b/src/app/app.routes.ts
+@@ -3,6 +3,8 @@ import { MovieList } from './movies/movie-list/movie-list';
+ import { MovieForm } from './movies/movie-form/movie-form';
+ import { Login } from './auth/login/login';
+ import { MovieDetails } from './movies/movie-details/movie-details';
++import { authGuard } from './auth/auth-guard';
++import { unsavedFormGuard } from './movies/unsaved-form-guard';
+ 
+ export const routes: Routes = [
+     { path: '', redirectTo: 'nuestra-cartelera', pathMatch: 'full' },
+@@ -21,6 +23,7 @@ export const routes: Routes = [
+         title: 'Iniciar Sesión'
+     },
+     {
+-        path: 'agregar-peliculas', component: MovieForm
++        path: 'agregar-peliculas', component: MovieForm,
++        canActivate: [authGuard] , canDeactivate: [unsavedFormGuard]
+     }
+ ];
+diff --git a/src/app/auth/auth-guard.ts b/src/app/auth/auth-guard.ts
+new file mode 100644
+index 0000000..5c94be7
+--- /dev/null
++++ b/src/app/auth/auth-guard.ts
+@@ -0,0 +1,14 @@
++import { inject } from '@angular/core';
++import { CanActivateFn, Router } from '@angular/router';
++import { AuthService } from './auth-service';
++
++export const authGuard: CanActivateFn = () => {
++  const auth = inject(AuthService);
++  const router = inject(Router);
++
++  if (!auth.isLoggedIn()) {
++    return router.createUrlTree(['/login']);
++  }
++
++  return true;
++};
+diff --git a/src/app/movies/movie-form/movie-form.ts b/src/app/movies/movie-form/movie-form.ts
+index 7e3ce5d..6dc6b00 100644
+--- a/src/app/movies/movie-form/movie-form.ts
++++ b/src/app/movies/movie-form/movie-form.ts
+@@ -64,6 +64,14 @@ export class MovieForm {
+     return this.form.controls.ageRating;
+   }
+ 
++  get dirty() {
++    return this.form.dirty;
++  }
++
++  get touched() {
++    return this.form.touched;
++  }
++
+   handleSubmit() {
+ 
+     if (this.form.invalid) {
+diff --git a/src/app/movies/unsaved-form-guard.ts b/src/app/movies/unsaved-form-guard.ts
+new file mode 100644
+index 0000000..5d74751
+--- /dev/null
++++ b/src/app/movies/unsaved-form-guard.ts
+@@ -0,0 +1,11 @@
++import { CanDeactivateFn } from '@angular/router';
++import { MovieForm } from './movie-form/movie-form';
++
++export const unsavedFormGuard: CanDeactivateFn<MovieForm> = (form) => {
++  
++  if (form.dirty || form.touched) {
++    return confirm('Desea salir sin guardar?');
++  }
++  
++  return true;
++};

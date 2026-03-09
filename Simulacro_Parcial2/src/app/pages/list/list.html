@@ -1,0 +1,28 @@
+<div class="bodyList">
+<h2>Book´s List</h2>
+
+
+<div id="listContainer">
+    <ul>
+        @for (book of books; track $index) {
+            <li>
+                <p>Title:</p>{{book.title}}
+                <p>Author:</p>{{book.author}}
+                <p>Genre:</p>{{book.genre}}
+                <p>Year:</p>{{book.year}}
+                <p>ATP:</p>{{book.ATP}}
+
+                <div id="bookButtons">
+                    <button [routerLink]="['/details',book.id]">See More</button>
+                    <button [routerLink]="['/edit',book.id]">Edit</button>
+                    <button (click)="deleteBook(book.id)">Delete</button>
+                </div>
+
+            </li>
+        }
+    </ul>
+
+</div>
+
+
+</div>

@@ -1,0 +1,26 @@
+:host {
+    background-color: var(--light-background-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1.5rem;
+    border-bottom: 1px solid;
+}
+ nav {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+ }
+
+ a {
+    text-decoration: none;
+    color: inherit;
+ }
+
+ a:hover {
+    text-decoration: underline;
+ }
+
+ .active {
+    color: var(--light-accent-color);
+ }

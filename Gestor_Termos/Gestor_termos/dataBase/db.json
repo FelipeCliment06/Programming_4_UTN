@@ -1,0 +1,49 @@
+{
+  "termos": [
+    {
+      "id": "1",
+      "marca": "ThermoKing",
+      "tipo": "Termo de acero inoxidable",
+      "color": "Plateado",
+      "capacidadLts": 1.2,
+      "importado": true,
+      "descripcion": "Termo de acero inoxidable con tapa hermética y aislación de doble pared."
+    },
+    {
+      "id": "2",
+      "marca": "Stanley",
+      "tipo": "Botella térmica",
+      "color": "Verde oliva",
+      "capacidadLts": 0.75,
+      "importado": true,
+      "descripcion": "Botella térmica resistente, ideal para actividades al aire libre."
+    },
+    {
+      "id": "3",
+      "marca": "Lumilagro",
+      "tipo": "Termo clásico",
+      "color": "Negro",
+      "capacidadLts": 1,
+      "importado": false,
+      "descripcion": "Termo tradicional de plástico reforzado, con pico vertedor y manija ergonómica."
+    },
+    {
+      "id": "4",
+      "marca": "Stanley",
+      "tipo": "Mate térmico",
+      "color": "Verde",
+      "capacidadLts": 0.35,
+      "importado": true,
+      "descripcion": "Mate térmico con tapa hermética, mantiene la temperatura por horas."
+    },
+    {
+      "id": "5",
+      "marca": "Termolar",
+      "tipo": "Termo con dispenser",
+      "color": "Rojo",
+      "capacidadLts": 1,
+      "importado": false,
+      "descripcion": "Termo con pico dispenser ideal para oficina o reuniones, resistente y práctico."
+    }
+  ]
+}

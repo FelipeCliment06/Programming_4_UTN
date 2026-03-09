@@ -1,0 +1,22 @@
+{
+  "equipos": [
+    {
+      "id": "5b62",
+      "nombre": "Felipe",
+      "nombreTecnico": "ivan de pineda",
+      "anioCreacion": "1950"
+    },
+    {
+      "id": "477b",
+      "nombre": "Felipe",
+      "nombreTecnico": "ivan de pineda",
+      "anioCreacion": "    "
+    },
+    {
+      "id": "73da",
+      "nombre": " ",
+      "nombreTecnico": " ",
+      "anioCreacion": " "
+    }
+  ]
+}

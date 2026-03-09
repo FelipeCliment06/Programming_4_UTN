@@ -1,0 +1,21 @@
+<h2>Nustras Rutinas</h2>
+
+<div id="lista-rutinas">
+    <ul>
+        @for (rutina of rutinas; track $index) {
+            <li>
+                <div>
+                    <p>{{rutina.customer}}</p>
+                    <p>Tipo: {{rutina.type}}</p>
+                </div>
+                <div>
+
+                    <p id="level">{{rutina.skillLevel}}</p>
+                    <button [routerLink]="['/details',rutina.id]" >Ver mas </button>
+                </div>
+                
+            </li>
+        }
+    </ul>
+
+</div>

@@ -1,0 +1,44 @@
+<h2>{{hasId? 'Editando termo':'Agregando termo'}}</h2>
+
+<form [formGroup]="form" (ngSubmit)="handleSubmit()">
+
+    <div class="campo-form">
+        <label for="marca">Marca:</label>
+        <input type="text" id="marca" formControlName="marca">
+    </div>
+
+    <div class="campo-form">
+        <label for="tipo">Tipo:</label>
+        <select name="tipo" id="tipo" formControlName="tipo">
+            <option value="" selected disabled>--seleccione el tipo---</option>
+            @for (tipo of tipos; track $index) {
+                <option [value]="tipo">{{tipo}}</option>
+            }
+        </select>
+    </div>
+
+    <div class="campo-form">
+        <label for="color">Color:</label>
+        <input type="text" id="color" formControlName="color">
+    </div>
+
+    <div class="campo-form">
+        <label for="capacidadLts">CapacidadLts:</label>
+        <input type="number" id="capacidadLts" formControlName="capacidadLts">
+    </div>
+
+    <div class="campo-form">
+        <label for="importado">Importado</label>
+        <input type="checkbox">
+    </div>
+
+    <div class="campo-form">
+        <label for="descripcion">Descripcion</label>
+        <textarea name="descripcion" id="descripcion" formControlName="descripcion"></textarea>
+    </div>
+
+    <div>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+    </div>
+</form>

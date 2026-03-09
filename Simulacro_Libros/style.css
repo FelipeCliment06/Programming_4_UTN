@@ -1,0 +1,56 @@
+*{
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+    min-height: 100vh;
+    
+}
+
+header, footer{
+    background-color: #008cff;
+    text-align: center;
+    padding: 15px;
+    color: aliceblue;
+    font-weight: bolder;
+}
+
+main{
+    display: flex;
+    flex: 1;
+    gap: 30px;
+    margin: 30px;
+}
+
+section{
+    flex: 1;
+    border: 2px solid #008cff ;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #008cff;
+}
+
+.contenedor-datos{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.tarjeta-libro{
+    background-color: azure;
+    display: flex;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    border-left: 4px solid #008cff;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+}
+

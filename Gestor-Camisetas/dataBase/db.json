@@ -1,0 +1,18 @@
+{
+  "jerseys": [
+    {
+      "id": "1",
+      "team": "bocax",
+      "year": 1990,
+      "size": "L",
+      "price": 5000
+    },
+    {
+      "id": "efd4",
+      "team": "riber",
+      "year": 2018,
+      "size": "L",
+      "price": 2000
+    }
+  ]
+}

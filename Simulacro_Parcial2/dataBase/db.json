@@ -1,0 +1,52 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Cien años de soledad",
+      "author": "Gabriel García Márquez",
+      "genre": "Suspense",
+      "year": 1967,
+      "ATP": true
+    },
+    {
+      "id": "2",
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Drama",
+      "year": 1949,
+      "ATP": false
+    },
+    {
+      "id": "3",
+      "title": "El señor de los anillos",
+      "author": "J. R. R. Tolkien",
+      "genre": "Science fiction",
+      "year": 1954,
+      "ATP": true
+    },
+    {
+      "id": "4",
+      "title": "Crimen y castigo",
+      "author": "Fiódor Dostoyevski",
+      "genre": "Drama",
+      "year": 1866,
+      "ATP": false
+    },
+    {
+      "id": "5",
+      "title": "Don Quijote de la Mancha",
+      "author": "Miguel de Cervantes",
+      "genre": "Animated",
+      "year": 1605,
+      "ATP": true
+    },
+    {
+      "id": "2b43",
+      "title": "felicitas",
+      "author": "Miguel de Cervantes",
+      "genre": "Action",
+      "year": 2020,
+      "ATP": null
+    }
+  ]
+}

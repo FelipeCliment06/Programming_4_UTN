@@ -1,0 +1,29 @@
+:host {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* width: 100%; */
+    height: 100vh;
+}
+
+.scroll-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer {
+    display: grid;
+    place-content: center;
+    height: 10vh;
+    border-top: 1px;
+    font-size: 1.4rem;
+}

@@ -1,0 +1,16 @@
+{
+  "extraterrestres": [
+    {
+      "id": "2",
+      "nombre": "Xelara",
+      "planeta": "Andrómeda-X",
+      "nivelPoder": 95
+    },
+    {
+      "id": "3",
+      "nombre": "Bloop",
+      "planeta": "Saturno",
+      "nivelPoder": 42
+    }
+  ]
+}

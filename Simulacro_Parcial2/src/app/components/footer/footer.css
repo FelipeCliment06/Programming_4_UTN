@@ -1,0 +1,11 @@
+footer{
+    min-height: 8vh;
+    background-color: #0088ff;
+    align-content: center;
+    border-top: 4px solid;
+}
+
+p{
+    color: #eee;
+    justify-self: center;
+}

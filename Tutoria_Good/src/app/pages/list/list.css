@@ -1,0 +1,45 @@
+/* Estilo para la lista */
+ul {
+    list-style-type: none; /* quita los bullets */
+    padding: 0;
+    padding-top: 10px;
+    margin: 0;
+    max-width: 600px; /* ancho máximo */
+    margin-left: auto;
+    margin-right: auto; /* centra la lista */
+}
+
+/* Estilo para cada elemento de la lista */
+li {
+    background-color: #f9f9f9; /* fondo suave */
+    border: 1px solid #ddd; /* borde discreto */
+    border-radius: 6px; /* esquinas redondeadas */
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* sombra ligera */
+}
+
+/* Estilo para los títulos dentro del li */
+li h3 {
+    margin: 4px 0; /* margen pequeño */
+    font-size: 1.1rem;
+    color: #333;
+}
+
+/* Estilo para el botón */
+li button {
+    background-color: #007bff; /* azul */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 8px;
+    font-size: 0.95rem;
+    transition: background-color 0.2s;
+}
+
+/* Hover para el botón */
+li button:hover {
+    background-color: #0056b3;
+}

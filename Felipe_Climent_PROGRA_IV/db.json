@@ -1,0 +1,46 @@
+{
+  "cuchillos": [
+    {
+      "id": "07de",
+      "nombre": "Polywood2",
+      "tipo": "Deshuesador",
+      "largoHoja": 30,
+      "largoTotal": 45
+    },
+    {
+      "id": "9258",
+      "nombre": "Century",
+      "tipo": "para Vegetales",
+      "largoHoja": 7,
+      "largoTotal": 18
+    },
+    {
+      "id": "658b",
+      "nombre": "Polywood",
+      "tipo": "de Pan",
+      "largoHoja": 18,
+      "largoTotal": 30
+    },
+    {
+      "id": "5cd5",
+      "nombre": "Century",
+      "tipo": "Mondador",
+      "largoHoja": 10,
+      "largoTotal": 21
+    },
+    {
+      "id": "7607",
+      "nombre": "Nygma",
+      "tipo": "Santoku",
+      "largoHoja": 16,
+      "largoTotal": 30
+    },
+    {
+      "id": "2ca4",
+      "nombre": "felipe",
+      "tipo": "Deshuesador",
+      "largoHoja": 12,
+      "largoTotal": 21
+    }
+  ]
+}

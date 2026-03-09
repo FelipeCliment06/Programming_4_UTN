@@ -1,0 +1,57 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+:root {
+    --background-color: #e3e4da;
+    --background-contrast-color: #b0b1a263;
+    --background-highlight-color: #f1f1ec;
+    --font-color: rgba(82, 95, 119, 1.00);
+}
+
+/* -- Estilos globales -- */
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--background-color);
+    color: var(--font-color);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* -- Fin estilos globales -- */
+/* -- Estilos del encabezado -- */
+
+header nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    height: 10vh;
+}
+
+header nav a {
+    display: inline-block;
+    padding: 0 2vw;
+    text-decoration: none;
+    color: var(--font-color);
+    border: var(--font-color) solid;
+    background-color: var(--background-highlight-color);
+    border-radius: 8px;
+    margin: 0 1vw;
+    transition: color .5s, background-color .5s;
+}
+
+header nav a:hover {
+    color: var(--background-highlight-color);
+    background-color: var(--font-color);
+}
+
+/* -- Fin estilos del encabezado -- */

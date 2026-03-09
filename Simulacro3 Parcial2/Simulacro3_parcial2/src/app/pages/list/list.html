@@ -1,0 +1,23 @@
+<h2>Lista de Libros</h2>
+
+
+
+    <ul>
+        @for (libro of libros; track $index) {
+            <li>
+                <p>Titulo: {{libro.titulo}}</p>
+                <p>Autor: {{libro.autor}}</p>
+                <p>Genero: {{libro.genero}}</p>
+                <p>Año Publicacion: {{libro.anioPublicacion}}</p>
+
+
+                <button [routerLink]="['/details',libro.id]">Ver mas</button>
+                <button [routerLink]="['/edit',libro.id]">editar</button>
+                <button (click)="EliminarLibro(libro.id)">Eliminar</button>
+
+
+            </li>
+        }
+    </ul>
+
+

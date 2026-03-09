@@ -1,0 +1,26 @@
+header{
+    height: 10vh;
+    background-color: black;
+    
+}
+
+ul{
+    display: flex;
+    justify-content: flex-end;
+    line-height: 10vh;
+    list-style: none;
+}
+
+a{
+    color: #eee;
+    text-decoration: none;
+    padding: 10px;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+
+
+

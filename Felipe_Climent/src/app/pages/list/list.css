@@ -1,0 +1,53 @@
+#lista-rutinas{
+    border: 1px solid rgb(255, 255, 255);
+    width: 80vw;
+    margin: auto;
+    min-height: 80vh;
+   
+
+
+}
+h2{
+    text-align: center;
+    color: #5e8cf7;
+    padding: 20px;
+    font-size: 8vh;
+}
+
+ul{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    width: 80%;
+list-style: none;
+padding: 20px;
+
+    }
+
+li{
+    border: 2px solid #5e8cf7;
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+p{
+    margin-bottom: 20px;
+    color: whitesmoke
+        
+}
+
+#level{
+    border: 2px solid #5e8cf7;
+    padding: 0 2px;
+    background-color:#5e8cf7 ;
+    border-radius: 15px;
+    text-align: center;
+}
+
+button{
+    background: linear-gradient(to left,#5e8cf7, blue);
+    padding: 10px 20px;
+}
+

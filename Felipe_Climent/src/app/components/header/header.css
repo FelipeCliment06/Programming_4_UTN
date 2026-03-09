@@ -1,0 +1,27 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    height: 10vh;
+    background-color: #2a2a2a;
+;
+}
+
+h2{
+    line-height: 10vh;
+    padding:  0 10px;
+}
+ul{
+display: flex;
+line-height: 10vh;
+gap: 20px;
+list-style: none;
+}
+
+
+a{
+    border: 1px solid  #444444;
+    padding: 5px;
+    border-radius: 5px;
+    color: whitesmoke;
+    text-decoration: none;
+}

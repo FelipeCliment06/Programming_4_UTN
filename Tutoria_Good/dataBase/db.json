@@ -1,0 +1,22 @@
+{
+  "profes": [
+    {
+      "id": "1",
+      "name": "Nica",
+      "age": 31,
+      "description": "no entiendo un qlo"
+    },
+    {
+      "id": "2",
+      "name": "Pri",
+      "age": 22,
+      "description": "me cae bien"
+    },
+      {
+      "id": "3",
+      "name": "Lucre",
+      "age": 27,
+      "description": "alta crack"
+    }
+  ]
+}

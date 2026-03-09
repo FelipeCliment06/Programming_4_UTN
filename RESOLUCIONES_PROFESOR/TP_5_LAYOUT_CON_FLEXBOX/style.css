@@ -1,0 +1,140 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+:root {
+    --background-color: #e3e4da;
+    --background-contrast-color: #b0b1a263;
+    --background-highlight-color: #f1f1ec;
+    --font-color: rgba(82, 95, 119, 1.00);
+    
+}
+
+/* -- Estilos globales -- */
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--background-color);
+    color: var(--font-color);
+}
+
+.main-container {
+    display: flex;
+    flex-direction: row;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* -- Fin estilos globales -- */
+/* -- Estilos del encabezado -- */
+
+header nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    height: 10vh;
+}
+
+header nav img {
+    max-height: 6vh;
+}
+
+header nav li:first-child {
+    margin-right: auto;
+}
+
+header nav a {
+    display: inline-block;
+    padding: 0 2vw;
+    text-decoration: none;
+    color: var(--font-color);
+    border: var(--font-color) solid;
+    background-color: var(--background-highlight-color);
+    border-radius: 8px;
+    margin: 0 1vw;
+    transition: color .5s, background-color .5s;
+}
+
+header nav li:first-child a {
+    border: none;
+    background-color: inherit;
+}
+
+header nav a:hover {
+    color: var(--background-highlight-color);
+    background-color: var(--font-color);
+}
+
+/* -- Fin estilos del encabezado -- */
+/* -- Estilos contenedor principal -- */
+/* -- Estilos del main -- */
+
+.main-container {
+    display: flex;
+    max-height: 80vh;
+    border-top: var(--font-color) solid;
+    border-bottom: var(--font-color) solid;
+}
+
+main {
+    flex-grow: 1;
+    min-width: 75vw;
+    border-left: var(--font-color) solid;
+    overflow: auto;
+    scroll-behavior: smooth;
+}
+
+h1,
+h2 {
+    padding: 6vh 0 2vh 0;
+    padding-left: 5%;
+}
+
+.main-container p {
+    padding: 1vh 10%;
+}
+
+/* -- Fin estilos del main -- */
+/* -- Estilos del menu de navegación lateral -- */
+
+.side-navbar {
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    padding-left: 40px;
+    font-size: 1.2em;
+}
+
+.side-navbar a {
+    display: inline-block;
+    color: var(--font-color);
+    text-decoration: none;
+    padding: 1vh 0;
+    cursor: pointer;
+}
+
+.side-navbar a:hover {
+    text-decoration: underline;
+}
+
+/* -- Fin estilos del menu de navegación lateral -- */
+/* -- Fin estilos contenedor principal -- */
+/* -- Estilos pie de página -- */
+
+footer {
+    min-height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* -- Fin estilos pie de página -- */

@@ -1,0 +1,22 @@
+header{
+    height: 10vh;
+    background: linear-gradient(to left, green, rgb(0, 254, 0));
+
+}
+
+ul{
+    display: flex;
+    justify-content: flex-end;
+    line-height: 10vh;
+    list-style: none;
+}
+
+a{
+    color: whitesmoke;
+    padding: 10px;
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}

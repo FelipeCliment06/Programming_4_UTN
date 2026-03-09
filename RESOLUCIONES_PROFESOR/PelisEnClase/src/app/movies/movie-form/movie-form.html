@@ -1,0 +1,58 @@
+<h2>{{ isEditing() ? 'Editando Película' : 'Agregar Películas'}}</h2>
+
+<form [formGroup]="form" (ngSubmit)="handleSubmit()">
+
+    <div class="form-field">
+        <label for="title">Título</label>
+        <input type="text" id="title" formControlName="title">
+        @if (title.hasError('required') && (title.dirty || title.touched)) {
+            <span>El títutlo es requerido</span>
+        }
+    </div>
+
+    <div class="form-field">
+        <label for="duration">Duración</label>
+        <input type="number" id="duration" formControlName="duration">
+        @if (duration.dirty || duration.touched) {
+            @if (duration.hasError('required')) {
+                <span>La duración es requerida</span>
+            } @else if (duration.hasError('min')) {
+                <span>La duración mínima es 40 minutos</span>
+            }
+        }
+    </div>
+
+    <div class="form-field">
+        <label for="genre">Género</label>
+        <select id="genre" formControlName="genre">
+            <option value="" selected disabled>Seleccione género</option>
+            @for (genre of genres; track $index) {
+                <option [value]="genre">{{ genre }}</option>
+            }
+        </select>
+    </div>
+
+    <h3>Clasificación por edades</h3>
+    <div class="form-field">
+        @for (ageRating of ageRatings; track $index) {
+            <label [for]="`rating-${ageRating}`">{{ageRating}}</label>
+            <input type="radio" [id]="`rating-${ageRating}`" [value]="ageRating" formControlName="ageRating">
+        }
+    </div>
+
+    <div class="form-field">
+        <label for="synopsis">Sinópsis</label>
+        <textarea id="synopsis" formControlName="synopsis" rows="4"></textarea>
+    </div>
+
+    <div class="form-field">
+        <label for="onBillboard">Disponible en cartelera: </label>
+        <input type="checkbox" id="onBillboard" formControlName="onBillboard">
+    </div>
+
+    <div class="form-actions">
+        <button type="reset">Borrar</button>
+        <button type="submit" [disabled]="form.invalid">Enviar</button>
+    </div>
+
+</form>

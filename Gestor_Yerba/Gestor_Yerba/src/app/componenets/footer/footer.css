@@ -1,0 +1,10 @@
+footer{
+    height: 8vh;
+    background: linear-gradient(to right, green, rgb(0, 255, 0));
+}
+
+p{
+    color: whitesmoke;
+    text-align: center;
+    line-height: 8vh;
+}

@@ -1,0 +1,172 @@
+// Objetos Utiles
+
+// Valor de PI
+console.log("PI:", Math.PI);
+
+// NÃºmero mÃ¡ximo entre varios valores
+console.log("MÃ¡ximo:", Math.max(3, 7, 9, 2));
+
+// NÃºmero mÃ­nimo entre varios valores
+console.log("MÃ­nimo:", Math.min(3, 7, 9, 2));
+
+// NÃºmero aleatorio entre 0 y 1
+console.log("Random (0 a 1):", Math.random());
+
+//NÃºmero entero entre 0 y 9:
+
+console.log(Math.floor(Math.random() * 10));
+
+
+// NÃºmero entero entre 1 y 10:
+
+console.log(Math.floor(Math.random() * 10) + 1);
+
+
+//NÃºmero entero entre min y max:
+
+function randomEntre(min, max) {
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+// Redondeo normal
+console.log("Redondeo:", Math.round(4.7));
+
+// Redondeo hacia arriba
+console.log("Ceil:", Math.ceil(4.2));
+
+// Redondeo hacia abajo
+console.log("Floor:", Math.floor(4.9));
+
+// Potencia (2^3)
+console.log("Potencia:", Math.pow(2, 3));
+
+// RaÃ­z cuadrada
+console.log("RaÃ­z cuadrada:", Math.sqrt(25));
+
+
+console.log("/////////JSON METODOS///////////")
+{
+  "nombre"; "Abril",
+  "edad"; 20,
+  "ciudad"; "Mar del Plata"
+}
+
+///JSON.parse() ->  convierte texto JSON a objeto JS
+let texto = '{"nombre": "Abril", "edad": 20}'; //json texto
+let objeto = JSON.parse(texto); 
+
+console.log(objeto.nombre); //  "Abril"
+console.log(objeto.edad);   // 20
+
+
+// JSON.stringify() -> convierte objeto JS a texto JSON
+let persona = { nombre: "Abril", edad: 20 };
+let textoJSON = JSON.stringify(persona);
+
+console.log(textoJSON); 
+//'{"nombre":"Abril","edad":20}' (es texto, no objeto)
+
+//PROPIEDADES OPCIONALES 
+console.log("/////////PROPIEDADES OPCIONALES///////////")
+//FREEZE
+
+let auto = { marca: "Toyota" };
+
+Object.freeze(auto);
+
+auto.modelo = "Corolla"; // no se agrega
+auto.marca = "Ford";     // no se modifica
+
+console.log(auto); 
+// { marca: "Toyota" }
+
+
+// OPERADOR (?)
+let usuario = { nombre: "Abril" };
+
+// Acceso normal (da error si no existe propiedad)
+/*console.log(usuario.direccion.calle); // Error*/
+
+// Con optional chaining
+console.log(usuario.direccion?.calle); // undefined (sin romper el programa)
+
+
+
+///ARRAYS
+console.log("/////////ARRAYS///////////")
+let frutas = ["manzana", "banana"];
+console.log(frutas);
+
+
+// push() â†’ agrega al final
+frutas.push("naranja");
+console.log(frutas); // ["manzana", "banana", "naranja"]
+
+// pop() â†’ elimina el Ãºltimo
+frutas.pop();
+console.log(frutas); // ["manzana", "banana"]
+
+// shift() â†’ elimina el primero
+frutas.shift();
+console.log(frutas); // ["banana"]
+
+// unshift() â†’ agrega al inicio
+frutas.unshift("kiwi");
+console.log(frutas); // ["kiwi", "banana"]
+
+// slice() â†’ copia una parte del array
+let copia = frutas.slice(0, 1); //DESDE HASTA
+console.log(copia); // ["kiwi"]
+
+// includes() â†’ verifica si existe un elemento
+console.log(frutas.includes("banana")); // true
+console.log(frutas.includes("pera"));   // false
+
+/// DATE 
+// ===============================
+//  Uso del objeto Date en JavaScript
+// ===============================
+
+// Crear un objeto Date con la fecha y hora actual
+let ahora = new Date();
+console.log("Fecha y hora actual:", ahora);
+
+// Crear una fecha especÃ­fica (aÃ±o, mes, dÃ­a)
+// Los meses empiezan en 0 (0=Enero, 11=Diciembre)
+let cumple = new Date(2004, 4, 15); // 15 de Mayo de 2004
+console.log("CumpleaÃ±os:", cumple);
+
+// Crear una fecha a partir de un string ISO
+let evento = new Date("2025-12-25T18:30:00");
+console.log("Evento:", evento);
+
+
+// ===============================
+//  Obtener partes de la fecha
+// ===============================
+console.log("AÃ±o:", ahora.getFullYear());     // Ej: 2025
+console.log("Mes (0-11):", ahora.getMonth()); // Ej: 7 (Agosto)
+console.log("DÃ­a del mes:", ahora.getDate()); // Ej: 29
+console.log("DÃ­a de la semana (0=Dom):", ahora.getDay()); // Ej: 5 (Viernes)
+console.log("Hora:", ahora.getHours());       // Ej: 10
+console.log("Minutos:", ahora.getMinutes());  // Ej: 45
+console.log("Segundos:", ahora.getSeconds()); // Ej: 30
+
+
+// ===============================
+// ðŸ“Œ Modificar una fecha
+// ===============================
+let fecha = new Date();
+fecha.setFullYear(2030);   // Cambiar el aÃ±o
+fecha.setMonth(11);        // Cambiar a Diciembre
+fecha.setDate(25);         // Cambiar al dÃ­a 25
+console.log("Fecha modificada:", fecha);
+
+
+// ===============================
+// ðŸ“Œ Convertir fecha a texto
+// ===============================
+console.log("Formato legible:", ahora.toDateString());      // Ej: Fri Aug 29 2025
+console.log("Hora legible:", ahora.toTimeString());         // Ej: 10:30:00 GMT-0300
+console.log("Formato local:", ahora.toLocaleDateString());  // Ej: 29/8/2025
+console.log("Formato ISO:", ahora.toISOString());           // Ej: 2025-08-29T13:30:00.000Z

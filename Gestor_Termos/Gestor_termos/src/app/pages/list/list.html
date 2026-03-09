@@ -1,0 +1,30 @@
+<h2>Lista de termos</h2>
+
+<table>
+    <thead>
+        <th>Marca</th>
+        <th>Tipo</th>
+        <th>Color</th>
+        <th>Capacidad_Lts</th>
+        <th>Importado</th>
+        <th>Detalle</th>
+        <th>Editar</th>
+        <th>Eliminar</th>
+    </thead>
+    <tbody>
+        @for (termo of termos; track $index) {
+            <tr>
+                <th>{{termo.marca}}</th>
+                <th>{{termo.tipo}}</th>
+                <th>{{termo.color}}</th>
+                <th>{{termo.capacidadLts}}</th>
+                <th>{{termo.importado}}</th>
+                <th [routerLink]="['/details',termo.id]" class="acciones">Ver mas</th>
+                <th [routerLink]="['/edit',termo.id]" class="acciones">Modificar</th>
+                <th (click)="deleteTermo(termo.id)" class="acciones">Borrar</th>
+            </tr>
+        }
+
+
+    </tbody>
+</table>

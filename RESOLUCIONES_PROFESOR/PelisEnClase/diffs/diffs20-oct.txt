@@ -1,0 +1,18 @@
+ src/app/app.routes.ts                           | 21 +++++++++--
+ src/app/auth/auth-service.ts                    | 40 +++++++++++++++++++++
+ src/app/auth/login/login.css                    |  0
+ src/app/auth/login/login.html                   | 22 ++++++++++++
+ src/app/auth/login/login.ts                     | 43 ++++++++++++++++++++++
+ src/app/auth/user.ts                            |  6 ++++
+ src/app/header/header.html                      | 10 ++++--
+ src/app/header/header.ts                        | 16 +++++++--
+ src/app/movies/movie-client.ts                  | 14 ++++++--
+ src/app/movies/movie-details/movie-details.css  |  0
+ src/app/movies/movie-details/movie-details.html | 15 ++++++++
+ src/app/movies/movie-details/movie-details.ts   | 48 +++++++++++++++++++++++++
+ src/app/movies/movie-form/movie-form.html       |  2 +-
+ src/app/movies/movie-form/movie-form.ts         | 33 +++++++++++++----
+ src/app/movies/movie-list/movie-list.html       |  1 +
+ src/app/movies/movie-list/movie-list.ts         |  5 +++
+ src/app/movies/movie-store.ts                   | 38 ++++++++++++++++++++
+ 17 files changed, 299 insertions(+), 15 deletions(-)

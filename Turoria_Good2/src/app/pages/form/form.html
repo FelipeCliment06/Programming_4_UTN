@@ -1,0 +1,29 @@
+<h2>{{hasId?'Editar equipo':'Agregar equipo'}}</h2>
+
+<form [formGroup]="form" (ngSubmit)="manejarForm()">
+    <label for="name">Nombre:</label>
+    <input type="text" id="name" formControlName="nombre">
+    @if (form.controls['nombre'].errors?.['required']&& form.get('nombre')?.touched) {
+        <p>*el nombre es obligatorio</p>
+    }
+    <label for="nameT">Nombre Tecnico:</label>
+    <input type="text" id="nameT" formControlName="nombreTecnico">
+     @if (form.controls['nombreTecnico'].errors?.['required']&& form.get('nombreTecnico')?.touched) {
+        <p>*el nombre del Tecnico es obligatorio</p>
+    }
+    <label for="anio">añoCreacion: </label>
+    <input type="text" id="anio" formControlName="anioCreacion">
+     @if (form.controls['anioCreacion'].errors?.['required']&& form.get('anioCreacion')?.touched) {
+        <p>*el anioCreacion es obligatorio</p>
+    }
+    @if (form.controls['anioCreacion'].errors?.['min']) {
+        <p>*cambia</p>
+    }
+      @if (form.controls['anioCreacion'].errors?.['max']) {
+        <p>*cambia</p>
+
+    }
+
+    <button>{{hasId?'Actualizar':'Agregar'}}</button>
+  
+</form>

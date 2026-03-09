@@ -1,0 +1,35 @@
+<h2>Books Form</h2>
+<h3>{{hasId? 'Editing Book' : 'Adding Book'}} </h3>
+
+<form [formGroup]="form" (ngSubmit)="handleSubmit()">
+
+    <label for="Title">Title:</label>
+    <input type="text" id="Title" formControlName="title">
+    
+    <label for="Author">Author:</label>
+    <input type="text" id="Author" formControlName="author">
+    
+    <label for="Genre">Genre:</label>
+    <select name="Genre" id="Genre" formControlName="genre">
+        <option value="">-- Select Genre --</option>
+        @for (genre of genres; track $index) {
+            <option [value]="genre">{{genre}}</option>
+        }
+    </select>
+    
+    <label for="Year">Year:</label>
+    <input type="number" id="Year" formControlName="year">
+    <div id="checkbox">
+        <label for="ATP">ATP:</label>
+        <input type="checkbox" id="ATP" formControlName="ATP">
+    </div>
+    
+
+    <div id="buttons">
+        <button type="submit">Send</button>
+        <button type="reset">Reset</button>
+
+    </div>
+    
+    
+</form>

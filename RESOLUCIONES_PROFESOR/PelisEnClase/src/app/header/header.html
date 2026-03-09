@@ -1,0 +1,14 @@
+<img src="logo.svg" alt="Movie Logo">
+
+<nav>
+    <a routerLink="/nuestra-cartelera" routerLinkActive="active">Nuestras Películas</a>
+    @if (auth.isLoggedIn()) {
+        <a routerLink="/agregar-peliculas" routerLinkActive="active">Agregar Películas</a>
+    }
+</nav>
+
+@if (auth.isLoggedIn()) {
+    <img src="logout.svg" alt="Logout button" (click)="logout()">
+} @else {
+    <img src="login.svg" alt="Login button" (click)="login()">
+}

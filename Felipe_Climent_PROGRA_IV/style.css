@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main{
+    display: flex;
+    flex: 1;
+}
+
+header,footer{
+    background-color: #978a78;
+    padding: 20px;
+    color: #eee;
+}
+header{
+    border-bottom: 2px solid black;
+}
+h1,h2{
+    text-align: center;
+    padding: 20px;
+}
+button{
+   background-color: #978a78;
+    padding: 4px;
+    color: #eee; 
+    border-radius: 8px;
+    margin: 5px;
+}
+
+
+header nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+
+}
+header nav ul a{
+    color: #eee;
+    text-decoration: none;
+    border: 2px solid;
+    border-radius: 15px;
+    padding: 5px;
+
+}
+
+section{
+    flex: 1;
+    background-color: #e5e5dc;
+    margin: 20px;
+    border:2px solid #978a78;
+    border-radius: 8px;
+}
+
+.tarjeta-cuchillo{
+    background-color: aliceblue;
+    margin: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+    border-left: 5px solid #978a78;
+    box-shadow: 0 0 10px#978a78;
+   
+}
+
+.info-cuchillo{
+padding: 8px;
+}
+
+
+.formulario-cuchillo{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.campo-cuchillo{
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    background-color: #e5e5dc;
+}
+
+
+
+button:hover, a:hover{
+cursor: pointer;
+background-color: #eee;
+color: #978a78;
+}
+
+.acciones-formulario{
+    display: flex;
+    justify-content: end;
+}
+
+
+.agregar-cuchillo{
+    max-height: max-content;
+}
+
+footer{
+    text-align: center;
+}

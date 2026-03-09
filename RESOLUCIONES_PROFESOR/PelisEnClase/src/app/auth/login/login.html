@@ -1,0 +1,22 @@
+<h2>Iniciar sesión</h2>
+
+<form [formGroup]="form" (ngSubmit)="login()">
+
+    <div class="form-field">
+        <label for="username">Nombre de usuario</label>
+        <input type="text" id="username" formControlName="username">
+    </div>
+
+    <div class="form-field">
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" formControlName="password">
+    </div>
+
+    <div class="form actions">
+        @if (wrongCredentials()) {
+            <span class="errors">Credenciales incorrectas</span>
+        }
+        <button type="reset">Borrar</button>
+        <button type="submit" [disabled]="form.invalid">Inciar Sesión</button>
+    </div>
+</form>

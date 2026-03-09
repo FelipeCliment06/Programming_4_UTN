@@ -1,0 +1,27 @@
+<h2>Lista yerba</h2>
+
+
+<table>
+    <thead>
+        <th>Marca</th>
+        <th>Tipo</th>
+        <th>Despalada?</th>
+        <th>Precio</th>
+        <th>Detalles</th>
+        <th>Editar</th>
+        <th>Eliminar</th>
+    </thead>
+    <tbody>
+        @for (yerba of yerbas; track $index) {
+            <tr>
+                <td>{{yerba.marca}}</td>
+                <td>{{yerba.tipo}}</td>
+                <td>{{yerba.despalada}}</td>
+                <td>{{yerba.precio}}</td>
+                <td [routerLink]="['/details',yerba.id]">Ver mas</td>
+                <td [routerLink]="['/edit',yerba.id]">Editar</td>
+                <td (click)="deleteYerba(yerba.id)">Eliminar</td>
+            </tr>
+        }
+    </tbody>
+</table>

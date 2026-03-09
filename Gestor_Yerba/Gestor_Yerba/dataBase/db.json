@@ -1,0 +1,39 @@
+{
+  "yerbas": [
+    {
+      "id": "1",
+      "marca": "Amanda",
+      "tipo": "Tradicional",
+      "despalada": true,
+      "precio": 6000
+    },
+    {
+      "id": "3",
+      "marca": "Playadito",
+      "tipo": "Tradicional",
+      "despalada": true,
+      "precio": 7000
+    },
+    {
+      "id": "e562",
+      "marca": "Amanda",
+      "tipo": "Suave",
+      "despalada": true,
+      "precio": 10000
+    },
+    {
+      "id": "fb7a",
+      "marca": "Playadito",
+      "tipo": "Con Hierbas",
+      "despalada": false,
+      "precio": 20001
+    },
+    {
+      "id": "e0d4",
+      "marca": "La Merced",
+      "tipo": "Tradicional",
+      "despalada": false,
+      "precio": 30000
+    }
+  ]
+}

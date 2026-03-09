@@ -1,0 +1,94 @@
+{
+  "movies": [
+    {
+      "id": "A4B9",
+      "title": "El Origen",
+      "duration": 148,
+      "genre": "Ciencia Ficción",
+      "ageRating": "PG-13",
+      "synopsis": "Un ladrón que roba secretos corporativos utilizando tecnología de sueños compartidos recibe una última misión: implantar una idea en la mente de un CEO.",
+      "onBillboard": true
+    },
+    {
+      "id": "C7D2",
+      "title": "Parásitos",
+      "duration": 132,
+      "genre": "Drama",
+      "ageRating": "R",
+      "synopsis": "Una familia pobre se infiltra en la vida de una familia rica, lo que desencadena una serie de eventos inesperados y oscuros.",
+      "onBillboard": false
+    },
+    {
+      "id": "E1F5",
+      "title": "Mad Max: Furia en el Camino",
+      "duration": 120,
+      "genre": "Acción",
+      "ageRating": "R",
+      "synopsis": "En un futuro post-apocalíptico, una mujer se rebela contra un tirano con la ayuda de un hombre llamado Max.",
+      "onBillboard": true
+    },
+    {
+      "id": "G8H3",
+      "title": "Coco",
+      "duration": 105,
+      "genre": "Fantasía",
+      "ageRating": "ATP",
+      "synopsis": "Miguel, un aspirante a músico, viaja a la Tierra de los Muertos para descubrir la verdadera historia de su familia.",
+      "onBillboard": false
+    },
+    {
+      "id": "I2J6",
+      "title": "Pulp Fiction",
+      "duration": 154,
+      "genre": "Suspenso",
+      "ageRating": "R",
+      "synopsis": "Las vidas de dos sicarios, un boxeador, la esposa de un gánster y una pareja de atracadores se entrelazan en cuatro historias de crimen y redención.",
+      "onBillboard": false
+    },
+    {
+      "id": "K5L0",
+      "title": "La La Land",
+      "duration": 128,
+      "genre": "Musical",
+      "ageRating": "PG-13",
+      "synopsis": "Un pianista de jazz y una aspirante a actriz se enamoran en Los Ángeles mientras intentan alcanzar sus sueños.",
+      "onBillboard": true
+    },
+    {
+      "id": "M9N1",
+      "title": "Buscando a Nemo",
+      "duration": 100,
+      "genre": "Aventura",
+      "ageRating": "G",
+      "synopsis": "Un pez payaso sobreprotector llamado Marlin, junto a una pez cirujano con pérdida de memoria, Dory, buscan al hijo de Marlin, Nemo.",
+      "onBillboard": false
+    },
+    {
+      "id": "O3P4",
+      "title": "El Conjuro",
+      "duration": 112,
+      "genre": "Terror",
+      "ageRating": "R",
+      "synopsis": "Dos investigadores de fenómenos paranormales son llamados para ayudar a una familia que está siendo aterrorizada por una presencia oscura en su granja.",
+      "onBillboard": true
+    },
+    {
+      "id": "Q6R7",
+      "title": "Amelie",
+      "duration": 122,
+      "genre": "Romance",
+      "ageRating": "PG-13",
+      "synopsis": "Una joven camarera de París decide cambiar la vida de las personas que la rodean para mejor, mientras busca su propio amor.",
+      "onBillboard": false
+    },
+    {
+      "id": "S0T8",
+      "title": "Monty Python y el Santo Grial",
+      "duration": 91,
+      "genre": "Comedia",
+      "ageRating": "PG-13",
+      "synopsis": "El Rey Arturo y sus Caballeros de la Mesa Redonda emprenden una búsqueda de una reliquia mítica.",
+      "onBillboard": true
+    }
+  ]
+}

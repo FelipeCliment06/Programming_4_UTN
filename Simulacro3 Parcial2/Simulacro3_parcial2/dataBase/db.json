@@ -1,0 +1,45 @@
+{
+  "libros": [
+    {
+      "id": "1",
+      "titulo": "mi fantacia con la colo",
+      "autor": "juan holgado",
+      "genero": "Romance",
+      "anioPublicacion": 2010
+    },
+    {
+      "id": "16ed",
+      "titulo": "Cien años de soledad2",
+      "autor": "felipe",
+      "genero": "Terror",
+      "anioPublicacion": 11
+    },
+    {
+      "id": "94d3",
+      "titulo": "dasdas",
+      "autor": "asdas",
+      "genero": "Terror",
+      "anioPublicacion": 12323
+    },   {
+      "id": "1",
+      "titulo": "mi fantacia con la colo",
+      "autor": "juan holgado",
+      "genero": "Romance",
+      "anioPublicacion": 2010
+    },
+    {
+      "id": "16ed",
+      "titulo": "Cien años de soledad2",
+      "autor": "felipe",
+      "genero": "Terror",
+      "anioPublicacion": 11
+    },
+    {
+      "id": "94d3",
+      "titulo": "dasdas",
+      "autor": "asdas",
+      "genero": "Terror",
+      "anioPublicacion": 12323
+    }
+  ]
+}

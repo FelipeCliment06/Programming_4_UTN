@@ -1,0 +1,132 @@
+*,
+*::after,
+*::before{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background-color: #e3e4da;
+    --background-contrast-color: #b0b1a263;
+    --background-highlight-color: #f1f1ec;
+    --font-color: rgba(82, 95, 119, 1.00);
+    font-family: sans-serif;
+}
+
+body{
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+    color: var(--font-color);
+}
+
+header nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    height:10vh ;
+    align-items: center;
+    
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+header nav img{
+    max-height: 6vh;
+    
+}
+header nav li:first-child{
+    margin-right: auto;
+}
+
+header nav a{
+    display: inline-block;
+    padding: 0 2vw;
+    text-decoration: none;
+    border: 2px solid var(--font-color);
+    color: var(--font-color);
+    border-radius: 8px;
+    background-color: var(--background-highlight-color);
+    margin: 0 2vw;
+    
+}
+
+header nav li:first-child a{
+    border: none;
+    background-color: transparent;
+}
+header nav li:first-child a {
+    border: none;
+    background-color: inherit;
+}
+
+header nav a:hover {
+    color: var(--background-highlight-color);
+    background-color: var(--font-color);
+}
+
+header nav{
+    border-bottom: 2px solid var(--font-color);
+}
+
+.contenedor{
+    display: flex;
+    max-height: 80vh;
+    border-top: var(--font-color) solid;
+    border-bottom: var(--font-color) solid;
+
+}
+
+.side-navbar {
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    padding-left: 40px;
+    font-size: 1.2em;
+}
+
+aside a{
+    display: inline-block;
+    color: var(--font-color);
+    text-decoration: none;
+    padding: 1vh 0;
+    cursor: pointer;
+}
+
+aside a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    min-height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main {
+    flex-grow:1;
+    min-width: 75vw;
+    border-left: var(--font-color) solid;
+    overflow: auto;
+    scroll-behavior: smooth;
+}
+
+h1,
+h2 {
+    padding: 6vh 0 2vh 0;
+    padding-left: 5%;
+}
+
+.contenedor p {
+    padding: 1vh 10%;
+}
+
+.main-container {
+    display: flex;
+    max-height: 80vh;
+    border-top: var(--font-color) solid;
+    border-bottom: var(--font-color) solid;
+}

@@ -1,0 +1,21 @@
+@let movie = this.movie();
+
+@if (movie) {
+    <h2>{{ movie.title }}</h2>
+    <p>Duración: {{ movie.duration }} minutos | Clasificación: {{ movie.ageRating }}</p>
+    @if (movie.synopsis) {
+        <h3>Sinópsis</h3>
+        <p>{{ movie.synopsis }}</p>
+    }
+
+    @if (auth.isLoggedIn()) {
+        <button (click)="toggleEdit()">Editar</button>
+    }
+    @if (auth.isAdmin()) {
+        <button (click)="handleDelete()">Borrar</button>
+    }
+
+    @if (isEditing()) {
+        <app-movie-form [isEditing]="true" [movie]="movie" (edited)="handleEdit($event)"></app-movie-form>
+    }
+}

@@ -1,0 +1,441 @@
+Diferencias entre el commit del 20 y del 24 de octubre
+
+ database/db.json                                | 92 +++++++++++++++++++++++--
+ src/app/movies/movie-details/movie-details.html | 14 ++--
+ src/app/movies/movie-details/movie-details.ts   | 30 ++++----
+ src/app/movies/movie-form/movie-form.html       | 28 ++++++++
+ src/app/movies/movie-form/movie-form.ts         | 45 +++++++++---
+ src/app/movies/movie-list/movie-list.html       | 40 +++++++----
+ src/app/movies/movie-list/movie-list.ts         |  7 +-
+ src/app/movies/movie.ts                         |  6 +-
+ 8 files changed, 209 insertions(+), 53 deletions(-)
+
+Mismas diferencias sin --stat
+
+diff --git a/database/db.json b/database/db.json
+index 7f09317..9e6ef1a 100644
+--- a/database/db.json
++++ b/database/db.json
+@@ -1,14 +1,94 @@
+ {
+   "movies": [
+     {
+-      "id": "8e5e",
+-      "title": "Harry Potter",
+-      "duration": 50
++      "id": "A4B9",
++      "title": "El Origen",
++      "duration": 148,
++      "genre": "Ciencia Ficción",
++      "ageRating": "PG-13",
++      "synopsis": "Un ladrón que roba secretos corporativos utilizando tecnología de sueños compartidos recibe una última misión: implantar una idea en la mente de un CEO.",
++      "onBillboard": true
+     },
+     {
+-      "id": "3e10",
+-      "title": "El Origen",
+-      "duration": 200
++      "id": "C7D2",
++      "title": "Parásitos",
++      "duration": 132,
++      "genre": "Drama",
++      "ageRating": "R",
++      "synopsis": "Una familia pobre se infiltra en la vida de una familia rica, lo que desencadena una serie de eventos inesperados y oscuros.",
++      "onBillboard": false
++    },
++    {
++      "id": "E1F5",
++      "title": "Mad Max: Furia en el Camino",
++      "duration": 120,
++      "genre": "Acción",
++      "ageRating": "R",
++      "synopsis": "En un futuro post-apocalíptico, una mujer se rebela contra un tirano con la ayuda de un hombre llamado Max.",
++      "onBillboard": true
++    },
++    {
++      "id": "G8H3",
++      "title": "Coco",
++      "duration": 105,
++      "genre": "Fantasía",
++      "ageRating": "ATP",
++      "synopsis": "Miguel, un aspirante a músico, viaja a la Tierra de los Muertos para descubrir la verdadera historia de su familia.",
++      "onBillboard": false
++    },
++    {
++      "id": "I2J6",
++      "title": "Pulp Fiction",
++      "duration": 154,
++      "genre": "Suspenso",
++      "ageRating": "R",
++      "synopsis": "Las vidas de dos sicarios, un boxeador, la esposa de un gánster y una pareja de atracadores se entrelazan en cuatro historias de crimen y redención.",
++      "onBillboard": false
++    },
++    {
++      "id": "K5L0",
++      "title": "La La Land",
++      "duration": 128,
++      "genre": "Musical",
++      "ageRating": "PG-13",
++      "synopsis": "Un pianista de jazz y una aspirante a actriz se enamoran en Los Ángeles mientras intentan alcanzar sus sueños.",
++      "onBillboard": true
++    },
++    {
++      "id": "M9N1",
++      "title": "Buscando a Nemo",
++      "duration": 100,
++      "genre": "Aventura",
++      "ageRating": "G",
++      "synopsis": "Un pez payaso sobreprotector llamado Marlin, junto a una pez cirujano con pérdida de memoria, Dory, buscan al hijo de Marlin, Nemo.",
++      "onBillboard": false
++    },
++    {
++      "id": "O3P4",
++      "title": "El Conjuro",
++      "duration": 112,
++      "genre": "Terror",
++      "ageRating": "R",
++      "synopsis": "Dos investigadores de fenómenos paranormales son llamados para ayudar a una familia que está siendo aterrorizada por una presencia oscura en su granja.",
++      "onBillboard": true
++    },
++    {
++      "id": "Q6R7",
++      "title": "Amelie",
++      "duration": 122,
++      "genre": "Romance",
++      "ageRating": "PG-13",
++      "synopsis": "Una joven camarera de París decide cambiar la vida de las personas que la rodean para mejor, mientras busca su propio amor.",
++      "onBillboard": false
++    },
++    {
++      "id": "S0T8",
++      "title": "Monty Python y el Santo Grial",
++      "duration": 91,
++      "genre": "Comedia",
++      "ageRating": "PG-13",
++      "synopsis": "El Rey Arturo y sus Caballeros de la Mesa Redonda emprenden una búsqueda de una reliquia mítica.",
++      "onBillboard": true
+     }
+   ]
+ }
+\ No newline at end of file
+diff --git a/src/app/movies/movie-details/movie-details.html b/src/app/movies/movie-details/movie-details.html
+index 57421e7..8f869a6 100644
+--- a/src/app/movies/movie-details/movie-details.html
++++ b/src/app/movies/movie-details/movie-details.html
+@@ -1,6 +1,12 @@
+-@if (movie()) {
+-    <h2>{{ movie()?.title }}</h2>
+-    <p>{{ movie()?.duration }}</p>
++@let movie = this.movie();
++
++@if (movie) {
++    <h2>{{ movie.title }}</h2>
++    <p>Duración: {{ movie.duration }} minutos | Clasificación: {{ movie.ageRating }}</p>
++    @if (movie.synopsis) {
++        <h3>Sinópsis</h3>
++        <p>{{ movie.synopsis }}</p>
++    }
+ 
+     @if (auth.isLoggedIn()) {
+         <button (click)="toggleEdit()">Editar</button>
+@@ -10,6 +16,6 @@
+     }
+ 
+     @if (isEditing()) {
+-        <app-movie-form [isEditing]="true" [movie]="movie()" (edited)="toggleEdit()"></app-movie-form>
++        <app-movie-form [isEditing]="true" [movie]="movie" (edited)="handleEdit($event)"></app-movie-form>
+     }
+ }
+\ No newline at end of file
+diff --git a/src/app/movies/movie-details/movie-details.ts b/src/app/movies/movie-details/movie-details.ts
+index 1d0dfcd..afa6ae3 100644
+--- a/src/app/movies/movie-details/movie-details.ts
++++ b/src/app/movies/movie-details/movie-details.ts
+@@ -1,9 +1,10 @@
+-import { Component, inject, OnInit, signal } from '@angular/core';
++import { Component, inject, linkedSignal, signal } from '@angular/core';
+ import { ActivatedRoute, Router } from '@angular/router';
+ import { AuthService } from '../../auth/auth-service';
+ import { Movie } from '../movie';
+-import { MovieStore } from '../movie-store';
+ import { MovieForm } from "../movie-form/movie-form";
++import { MovieClient } from '../movie-client';
++import { toSignal } from '@angular/core/rxjs-interop';
+ 
+ @Component({
+   selector: 'app-movie-details',
+@@ -11,36 +12,33 @@ import { MovieForm } from "../movie-form/movie-form";
+   templateUrl: './movie-details.html',
+   styleUrl: './movie-details.css'
+ })
+-export class MovieDetails implements OnInit {
++export class MovieDetails {
+ 
+-  private readonly store = inject(MovieStore);
++  private readonly client = inject(MovieClient);
+   private readonly route = inject(ActivatedRoute);
+   private readonly router = inject(Router);
+   protected readonly auth = inject(AuthService);
+ 
+   private readonly id = this.route.snapshot.paramMap.get('id')!;
+-  protected readonly movie = signal<Movie | undefined>(undefined);
++  protected readonly movieSource = toSignal(this.client.getMovieById(this.id));
++  protected readonly movie = linkedSignal(() => this.movieSource());
+   protected readonly isEditing = signal(false);
+ 
+-  ngOnInit(): void {
+-    this.store.getMovieById(this.id).subscribe(
+-      movie => this.movie.set(movie)
+-    );
+-  }
+-
+   toggleEdit() {
+     this.isEditing.set(!this.isEditing());
+   }
+ 
+-  /* TODO: lo vemos el viernes */
+-  handleEdit() { // recibir el evento
+-    this.toggleEdit(); // settear
++  handleEdit(movie: Movie) {
++    this.movie.set(movie);
++    this.toggleEdit();
+   }
+ 
+   handleDelete() {
+     if (confirm('Desea borrar la película')) {
+-      this.store.deleteMovie(this.movie()?.id!);
+-      this.router.navigateByUrl('/nuestra-cartelera');
++      this.client.deleteMovie(this.movie()?.id!).subscribe(() => {
++        alert('Película borrada con éxito');
++        this.router.navigateByUrl('/nuestra-cartelera');
++      });
+     }
+   }
+ 
+diff --git a/src/app/movies/movie-form/movie-form.html b/src/app/movies/movie-form/movie-form.html
+index c7df4c2..e3dc88f 100644
+--- a/src/app/movies/movie-form/movie-form.html
++++ b/src/app/movies/movie-form/movie-form.html
+@@ -22,6 +22,34 @@
+         }
+     </div>
+ 
++    <div class="form-field">
++        <label for="genre">Género</label>
++        <select id="genre" formControlName="genre">
++            <option value="" selected disabled>Seleccione género</option>
++            @for (genre of genres; track $index) {
++                <option [value]="genre">{{ genre }}</option>
++            }
++        </select>
++    </div>
++
++    <h3>Clasificación por edades</h3>
++    <div class="form-field">
++        @for (ageRating of ageRatings; track $index) {
++            <label [for]="`rating-${ageRating}`">{{ageRating}}</label>
++            <input type="radio" [id]="`rating-${ageRating}`" [value]="ageRating" formControlName="ageRating">
++        }
++    </div>
++
++    <div class="form-field">
++        <label for="synopsis">Sinópsis</label>
++        <textarea id="synopsis" formControlName="synopsis" rows="4"></textarea>
++    </div>
++
++    <div class="form-field">
++        <label for="onBillboard">Disponible en cartelera: </label>
++        <input type="checkbox" id="onBillboard" formControlName="onBillboard">
++    </div>
++
+     <div class="form-actions">
+         <button type="reset">Borrar</button>
+         <button type="submit" [disabled]="form.invalid">Enviar</button>
+diff --git a/src/app/movies/movie-form/movie-form.ts b/src/app/movies/movie-form/movie-form.ts
+index 81e37d7..7e3ce5d 100644
+--- a/src/app/movies/movie-form/movie-form.ts
++++ b/src/app/movies/movie-form/movie-form.ts
+@@ -2,6 +2,7 @@ import { Component, effect, inject, input, output } from '@angular/core';
+ import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
+ import { MovieStore } from '../movie-store';
+ import { Movie } from '../movie';
++import { MovieClient } from '../movie-client';
+ 
+ @Component({
+   selector: 'app-movie-form',
+@@ -11,12 +12,13 @@ import { Movie } from '../movie';
+ })
+ export class MovieForm {
+ 
++  // private readonly movieStore = inject(MovieStore);
+   private readonly formBuilder = inject(FormBuilder);
+-  private readonly movieStore = inject(MovieStore);
++  private readonly client = inject(MovieClient);
+ 
+   readonly movie = input<Movie>();
+   readonly isEditing = input(false);
+-  readonly edited = output(); // <movie>
++  readonly edited = output<Movie>();
+ 
+   constructor() {
+     effect(() => {
+@@ -26,9 +28,24 @@ export class MovieForm {
+     });
+   }
+ 
++  protected readonly genres = [
++    'Acción', 'Aventura', 'Ciencia Ficción',
++    'Comedia', 'Documental', 'Drama',
++    'Fantasía', 'Musical', 'Suspenso',
++    'Terror', 'Romance'
++  ];
++
++  protected readonly ageRatings = [
++    'G', 'PG-13', 'R', 'ATP'
++  ];
++
+   protected readonly form = this.formBuilder.nonNullable.group({
+     title: ['', [Validators.required]],
+-    duration: [0, [Validators.required, Validators.min(40)]]
++    duration: [0, [Validators.required, Validators.min(40)]],
++    genre: ['', [Validators.required]],
++    ageRating: ['', [Validators.required]],
++    synopsis: [''],
++    onBillboard: [false]
+   });
+ 
+   get title() {
+@@ -39,6 +56,14 @@ export class MovieForm {
+     return this.form.controls.duration;
+   }
+ 
++  get genre() {
++    return this.form.controls.genre;
++  }
++
++  get ageRating() {
++    return this.form.controls.ageRating;
++  }
++
+   handleSubmit() {
+ 
+     if (this.form.invalid) {
+@@ -47,18 +72,20 @@ export class MovieForm {
+     }
+ 
+     if (confirm('Desea confirmar los datos?')) {
++
+       const movie = this.form.getRawValue();
+       if (this.isEditing()) {
+-        this.movieStore.updateMovie(movie, this.movie()?.id!).subscribe(() => {
+-          /* TODO: lo vemos el viernes */
+-          this.edited.emit(); //emitir la peli
++
++        this.client.updateMovie(movie, this.movie()?.id!).subscribe((m) => {
++          this.edited.emit(m);
+         });
+       } else {
+ 
+-        this.movieStore.addMovie(movie);
+-        alert('Película agregada con éxito');
++        this.client.addMovie(movie).subscribe(() => {
++          alert('Película agregada con éxito');
++          this.form.reset();
++        });
+ 
+-        this.form.reset();
+       }
+     }
+   }
+diff --git a/src/app/movies/movie-list/movie-list.html b/src/app/movies/movie-list/movie-list.html
+index baa132d..e8e3998 100644
+--- a/src/app/movies/movie-list/movie-list.html
++++ b/src/app/movies/movie-list/movie-list.html
+@@ -1,19 +1,29 @@
+ <h1>Nuestra Cartelera</h1>
++@let movies = this.movies();
+ 
+-<table>
+-    <thead>
+-        <tr>
+-            <td>Título</td>
+-            <td>Duración</td>
+-        </tr>
+-    </thead>
+-    <tbody>
+-        @for (movie of movies(); track movie.id) {
++@if (movies) {
++    <table>
++        <thead>
+             <tr>
+-                <td>{{ movie.title }}</td>
+-                <td>{{ movie.duration }}</td>
+-                <td (click)="navigateToDetails(movie.id!)">Ver más</td>
++                <td>Título</td>
++                <td>Duración</td>
++                <td>Género</td>
++                <td>Clasificación por edades</td>
++                <td>En cartelera</td>
++                <td>Detalles</td>
+             </tr>
+-        }
+-    </tbody>
+-</table>
+\ No newline at end of file
++        </thead>
++        <tbody>
++            @for (movie of movies; track movie.id) {
++                <tr>
++                    <td>{{ movie.title }}</td>
++                    <td>{{ movie.duration }}</td>
++                    <td>{{ movie.genre }}</td>
++                    <td>{{ movie.ageRating }}</td>
++                    <td>{{ movie.onBillboard ? 'Sí' : 'No' }}</td>
++                    <td (click)="navigateToDetails(movie.id!)">Ver más</td>
++                </tr>
++            }
++        </tbody>
++    </table>
++}
+\ No newline at end of file
+diff --git a/src/app/movies/movie-list/movie-list.ts b/src/app/movies/movie-list/movie-list.ts
+index 31c05ce..31df4f0 100644
+--- a/src/app/movies/movie-list/movie-list.ts
++++ b/src/app/movies/movie-list/movie-list.ts
+@@ -1,6 +1,8 @@
+ import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+ import { MovieStore } from '../movie-store';
+ import { Router } from '@angular/router';
++import { MovieClient } from '../movie-client';
++import { toSignal } from '@angular/core/rxjs-interop';
+ 
+ @Component({
+   selector: 'app-movie-list',
+@@ -11,9 +13,10 @@ import { Router } from '@angular/router';
+ })
+ export class MovieList {
+ 
+-  private readonly movieStore = inject(MovieStore);
++  // private readonly movieStore = inject(MovieStore);
++  private readonly client = inject(MovieClient);
+   private readonly router = inject(Router);
+-  protected readonly movies = this.movieStore.getMovies();
++  protected readonly movies = toSignal(this.client.getMovies());
+ 
+   navigateToDetails(id: string | number) {
+     this.router.navigateByUrl(`nuestra-cartelera/${id}`);
+diff --git a/src/app/movies/movie.ts b/src/app/movies/movie.ts
+index 5e7565e..30340ae 100644
+--- a/src/app/movies/movie.ts
++++ b/src/app/movies/movie.ts
+@@ -1,5 +1,9 @@
+ export interface Movie {
+     id?: string | number,
+     title: string,
+-    duration: number
++    duration: number,
++    genre: string,
++    ageRating: string,
++    synopsis?: string,
++    onBillboard: boolean
+ }

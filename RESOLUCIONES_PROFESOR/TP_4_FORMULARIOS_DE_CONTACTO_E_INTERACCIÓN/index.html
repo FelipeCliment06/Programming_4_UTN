@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios de contacto e interacción</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Formularios de contacto e interacción</h1>
+    <main>
+        <form autocomplete="off">
+            <fieldset>
+                <legend>Agregar un producto</legend>
+                <label for="nombre-producto">Nombre del producto</label>
+                <input type="text" id="nombre-producto" placeholder="Pan de molde" required minlength="3">
+                <label for="precio">Precio</label>
+                <div class="contenedor-precio">
+                    <span class="simbolo-precio">$</span>
+                    <input type="number" id="precio" placeholder="3200.00" required min="100">
+                </div>
+                <label for="categoria">Categoría</label>
+                <select id="categoria" required>
+                    <option value="">--Elija una categoría--</option>
+                    <option value="cuarterio-dulce">Cuarterío dulce</option>
+                    <option value="cuarterio-salado">Cuarterío salado</option>
+                    <option value="facturas">Facturas</option>
+                    <option value="panaderia">Panadería</option>
+                    <option value="postres">Postres</option>
+                    <option value="sandwicheria">Sandwichería</option>
+                    <option value="lunch">Servicio de lunch</option>
+                </select>
+                <div>
+                    <label class="inline max-content" for="apto-celiacos">Apto para celíacos</label>
+                    <input class="inline max-content" type="checkbox" id="apto-celiacos">
+                </div>
+                <div class="buttons">
+                    <input class="inline" type="reset" value="borrar">
+                    <input class="inline" type="submit" value="enviar">
+                </div>
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+        <form>
+            <h2>Contacto</h2>
+            <label for="nombre-contacto">Nombre</label>
+            <input type="text" id="nombre-contacto" placeholder="Juan" required>
+            <label for="apellido-contacto">Apellido</label>
+            <input type="text" id="apellido-contacto" placeholder="Perez" required>
+            <label for="mail">e-mail</label>
+            <input type="mail" id="mail" placeholder="usuario@ejemplo.com" required>
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" rows="10" placeholder="Dejá tu mensaje..."></textarea>
+            <div class="buttons">
+                <input class="inline" type="reset" value="borrar">
+                <input class="inline" type="submit" value="enviar">
+            </div>
+        </form>
+    </footer>
+</body>
+
+</html>

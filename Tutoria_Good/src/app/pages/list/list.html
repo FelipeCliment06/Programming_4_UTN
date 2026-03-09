@@ -1,0 +1,13 @@
+<ul>
+    @for (t of listado; track $index) {
+    
+    <li>
+        <h3>{{t.name}}</h3>
+        <h3>{{t.age}}</h3>
+        <h3>{{t.description}}</h3>
+
+        <button [routerLink]="['/list', t.id]">Ver detalle</button>
+
+    </li>
+    }
+</ul>

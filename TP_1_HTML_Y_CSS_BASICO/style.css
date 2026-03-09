@@ -1,0 +1,38 @@
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+    text-align: center;
+   
+
+}
+
+.titulo{
+   
+    font-size: 2em;
+    color: #4367a9;
+    
+}
+   
+
+.contenedor {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    max-width: 400px;
+    margin: 0 auto;
+    
+    
+}
+.listas {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    
+}
+ /* Subtítulos */
+h3 {
+    margin-bottom: 10px;
+    text-decoration: underline;
+}

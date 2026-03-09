@@ -1,0 +1,22 @@
+{
+  "libros": [
+    {
+      "id": "2",
+      "titulo": "El Principito2",
+      "autor": "Antoine de Saint-Exupéry",
+      "añoPublicacion": null
+    },
+    {
+      "id": "3",
+      "titulo": "1984",
+      "autor": "George Orwell",
+      "añoPublicacion": 1949
+    },
+    {
+      "id": "4",
+      "titulo": "Don Quijote de la Mancha",
+      "autor": "Miguel de Cervantes",
+      "añoPublicacion": 1605
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+/* You can add global styles to this file, and also import other style files */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --font-color: #333333;
+    --background-color: #F5F5F5;
+    --light-background-color: #FFFFFF;
+    --dark-background-color: #BDC3C7;
+    --light-accent-color: #5e53dd;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--font-color);
+}

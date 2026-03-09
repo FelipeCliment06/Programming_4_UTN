@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panadería UTN</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="form.css">
+    <script type="module" src="add-product.js"></script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Nuestros productos</a></li>
+                <li><a href="#">Agregar productos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <form autocomplete="off">
+            <fieldset>
+                <legend>Agregar un producto</legend>
+                <label for="nombre-producto">Nombre del producto</label>
+                <input type="text" id="nombre-producto" placeholder="Pan de molde" required minlength="3">
+                <label for="precio">Precio</label>
+                <div class="contenedor-precio">
+                    <span class="simbolo-precio">$</span>
+                    <input type="number" id="precio" placeholder="3200.00" required min="100">
+                </div>
+                <label for="categoria">Categoría</label>
+                <select id="categoria" required>
+                    <option value="">--Elija una categoría--</option>
+                    <option value="Cuarterío dulce">Cuarterío dulce</option>
+                    <option value="Cuarterío salado">Cuarterío salado</option>
+                    <option value="Facturas">Facturas</option>
+                    <option value="Panadería">Panadería</option>
+                    <option value="Postres">Postres</option>
+                    <option value="Sandwichería">Sandwichería</option>
+                    <option value="Servicio de Lunch">Servicio de lunch</option>
+                </select>
+                <div>
+                    <label class="inline max-content" for="apto-celiacos">Apto para celíacos</label>
+                    <input class="inline max-content" type="checkbox" id="apto-celiacos">
+                </div>
+                <div class="buttons">
+                    <input class="inline" type="reset" value="borrar">
+                    <input class="inline" type="submit" value="enviar">
+                </div>
+            </fieldset>
+        </form>
+    </main>
+</body>
+
+</html>

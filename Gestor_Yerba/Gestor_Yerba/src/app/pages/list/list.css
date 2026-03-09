@@ -1,0 +1,22 @@
+h2{
+    text-align: center;
+    padding: 20px;
+    color: aliceblue;
+    font-size: 8vh;
+}
+
+table{
+    margin: auto;
+    border-collapse:collapse ;
+    background-color: rgb(0, 128, 0);
+}
+
+td,th{
+    border: 2px solid rgba(170, 172, 49, 0.902);
+    text-align: center;
+    padding: 5px;
+    color: whitesmoke;
+}
+
+
+

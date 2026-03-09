@@ -1,0 +1,22 @@
+{
+  "extraterrestres": [
+    {
+      "id": "4",
+      "nombre": "cr7",
+      "planeta": "saturno",
+      "nivelPoder": 0
+    },
+    {
+      "id": "9366",
+      "nombre": "Loki",
+      "planeta": "lokilandia",
+      "nivelPoder": 55
+    },
+    {
+      "id": "8da9",
+      "nombre": "felipe",
+      "planeta": "pluton",
+      "nivelPoder": -1
+    }
+  ]
+}

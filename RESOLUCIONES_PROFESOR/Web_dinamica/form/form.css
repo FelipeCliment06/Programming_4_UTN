@@ -1,0 +1,58 @@
+form {
+    width: 75%;
+    margin: auto;
+}
+
+fieldset {
+    border-radius: 4px;
+}
+
+legend {
+    text-align: center;
+}
+
+label {
+    display: inline-block;
+    padding: 10px;
+    margin: 4px 0;
+}
+
+input, select, textarea {
+    display: block;
+    padding: 10px;
+    margin: 4px 0;
+    width: 100%;
+    color: inherit;
+}
+
+.contenedor-precio {
+    position: relative;
+}
+
+.simbolo-precio {
+    position: absolute;
+    padding: 10px;
+    left: 5px;
+}
+
+#precio {
+    padding-left: 25px;
+}
+
+.inline {
+    display: inline-block;
+}
+
+.max-content {
+    width: max-content;
+}
+
+.buttons {
+    text-align: center;
+}
+
+input[type="reset"],
+input[type="submit"] {
+    width: 45%;
+    margin: 4px;
+}

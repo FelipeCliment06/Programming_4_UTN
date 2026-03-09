@@ -1,0 +1,11 @@
+footer{
+    height: 8vh;
+    background: linear-gradient(to right, red,black);
+}
+
+p{
+    text-align: center;
+    line-height: 8vh;
+    color: aliceblue;
+    font-weight: bolder;
+}

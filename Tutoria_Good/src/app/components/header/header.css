@@ -1,0 +1,24 @@
+header{
+    background-color: #2022b2;
+    height: 10vh;
+}
+
+ul{
+    display: flex;
+    justify-content: flex-end;
+}
+
+li{
+    line-height: 10vh;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    padding: 10px;
+    color: aliceblue;
+}
+
+a:hover{
+    text-decoration: underline;
+}

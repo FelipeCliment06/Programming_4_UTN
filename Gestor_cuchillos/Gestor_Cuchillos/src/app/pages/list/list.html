@@ -1,0 +1,22 @@
+<h2>Lista de Cuchillos</h2>
+
+<div id="body-list">
+
+    <ul>
+        @for (cuchillo of cuchillos; track $index) {
+         <li>
+            <p>Nombre: {{cuchillo.nombre}}</p>
+            <p>Tipo: {{cuchillo.tipo}}</p>
+            <p>Largo Hoja: {{cuchillo.largo_hoja}}</p>
+            <p>Largo Total: {{cuchillo.largo_total}}</p>
+
+            <button [routerLink]="['/details', cuchillo.id]">Ver mas</button>
+            <button [routerLink]="['/edit',cuchillo.id]">Editar</button>
+            <button (click)="DeleteCuchillo(cuchillo.id)">Eliminar</button>
+         </li>   
+        }
+    </ul>
+
+
+
+</div>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1> Gestion de Extraterrestres</h1>
+    </header>
+
+    <main>
+        <section class="lista-Extraterrestres">
+            <h2>lista_de_Extraterrestres</h2>
+
+            <div class="contenedor-datos">
+                <p>Cargando Datos...</p>
+                <article class="tarjeta-extraterrestre">
+                    <div class="datos-extraterrestre">
+                        <h3>Nombre</h3>
+                        <p>Planeta:</p>
+                        <p>Nivel_de_poder:</p>
+                    </div>
+                    <div class="acciones-tarjeta">
+                        <button class="editar">editar</button>
+                        <button class="eliminar">eliminar</button>
+                    </div>
+                </article>
+                
+            </div>
+
+
+        </section>
+        <section class="ingreso-edicion-de-extraterrestres">
+            <h2>ingreso/edicion de extraterrestres</h2>
+            
+            <form autocomplete="off" class="formulario-extraterrestre">
+                <div class="campo-formulario">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" name="nombre" id"nombre" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="planeta">Planeta:</label>
+                    <input type="text" name="planeta" id="planeta" required>
+                </div>
+                
+                <div class="campo-formulario">
+                    <label for="nivelPoder">Nivel_de_poder:</label>
+                    <input type="number" name="nivelPoder" id="nivelPoder" min="0" required>
+                </div>
+                
+                <div class="botones">
+                    <button type="submit">Guardar</button>
+                    <button type="reset">Limpiar</button>
+                </div>
+                
+            </form>
+            
+
+        
+        </section>
+    </main>
+
+    <footer>
+        <p>Derechos reservados</p>
+    </footer>
+    
+    <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+form{
+    border: 2px solid;
+    display: flex;
+    flex-direction: column;
+    width: 80vh;
+    margin: auto;
+    padding: 20px;
+}
+
+label, input, select{
+    width: 100%;
+
+}
+input, select{
+    margin: 10px 0;    
+}
+
+button{
+    margin: 10px 0;
+    padding: 5px;
+}
+
+h2{
+    text-align: center;
+    padding: 20px;
+}

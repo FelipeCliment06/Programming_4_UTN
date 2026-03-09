@@ -1,0 +1,38 @@
+<form [formGroup]="form" (ngSubmit)="handleSubmit()">
+
+    <fieldset>
+
+        <label for="name">Nombre: </label>
+        <input type="text" id="name" formControlName="name">
+        @if(name.hasError ('required') && name.touched){
+            <p>*El nombre es obligatorio</p>
+        }
+
+    </fieldset>
+
+    <fieldset>
+
+        <label for="age">Edad: </label>
+        <input type="number" id="age" formControlName="age">
+        @if(age.hasError ('required') && age.touched){
+            <p>*La edad es obligatoria</p>
+        }@else if (age.hasError('min')&& age.touched) {
+            <p>*La edad debe ser mayor a 18</p>
+        }
+
+    </fieldset>
+
+    <fieldset>
+        
+        <label for="description">Descripcion: </label>
+        <input type="text" id="descripcion" formControlName="description">
+        @if(description.hasError ('required') && description.touched){
+            <p>*La descrpcion es obligatoria</p>
+        }
+
+    </fieldset>
+
+    <button>Enviar</button>
+
+
+</form>

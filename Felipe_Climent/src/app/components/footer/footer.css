@@ -1,0 +1,11 @@
+footer{
+    height: 8vh;
+    background-color: #2a2a2a;
+    text-align: center;
+    margin-top: 20px;
+
+}
+p{
+    color: aliceblue;
+    line-height: 8vh;
+}

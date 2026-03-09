@@ -1,0 +1,28 @@
+{
+  "mates": [
+    {
+      "id": "1",
+      "nombre": "Mate Camionero de algarrobo",
+      "modelo": "Camionero",
+      "material": "Algarrobo",
+      "precio": 40001,
+      "descripcion": "chuku"
+    },
+    {
+      "id": "ab95",
+      "nombre": "Mate sanma",
+      "modelo": "Camionero",
+      "material": "Calabaza",
+      "precio": 50000,
+      "descripcion": "chuku"
+    },
+    {
+      "id": "7f06",
+      "nombre": "gay",
+      "modelo": "imperial",
+      "material": "Plastico",
+      "precio": 44,
+      "descripcion": "sos re gay si tenes este\n"
+    }
+  ]
+}

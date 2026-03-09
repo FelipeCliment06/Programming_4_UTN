@@ -1,0 +1,22 @@
+<h2>Lista de Mates!</h2>
+
+<div>
+
+    <ul>
+        @for (mate of mates; track $index) {
+            <li>
+                <P>Nombre: {{mate.nombre}}</P>
+                <P>Modelo: {{mate.modelo}}</P>
+                <P>Material: {{mate.material}}</P>
+                <P>Precio: {{mate.precio}}</P>
+
+                <button [routerLink]="['/details',mate.id]">Ver mas</button>
+                <button [routerLink]="['/edit',mate.id]">Editar</button>
+                <button (click)="deleteMates(mate.id)">Eliminar</button>
+            </li>
+        }
+
+    </ul>
+    
+
+</div>

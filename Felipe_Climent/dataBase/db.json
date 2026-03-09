@@ -1,0 +1,57 @@
+{
+  "routines": [
+    {
+      "id": "as4h",
+      "customer": "Diego Fernánde",
+      "type": "Cardio",
+      "duration": 60,
+      "skillLevel": "Intermedio",
+      "IsGroupSession": true,
+      "notes": "Enfocarse en piernas y glúteos."
+    },
+    {
+      "id": "jm9u",
+      "customer": "Valentina López",
+      "type": "Flexibilidad",
+      "duration": 50,
+      "isGroupSession": true,
+      "skillLevel": "Principiante"
+    },
+    {
+      "id": "cf45",
+      "customer": "Tomás Herrera",
+      "type": "Cardio",
+      "duration": 40,
+      "skillLevel": "Avanzado",
+      "isGroupSession": false,
+      "notes": "Incluir sprints de 1 minuto cada 10 minutos."
+    },
+    {
+      "id": "fc5c",
+      "customer": "Juan holgado",
+      "type": "Fuerza",
+      "duration": 23,
+      "skillLevel": "Intermedio",
+      "IsGroupSession": false,
+      "notes": ""
+    },
+    {
+      "id": "ec6a",
+      "customer": "Juan holgado",
+      "type": "Fuerza",
+      "duration": 34,
+      "skillLevel": "Principiante",
+      "IsGroupSession": true,
+      "notes": ""
+    },
+    {
+      "id": "a447",
+      "customer": "Juan holgado",
+      "type": "Fuerza",
+      "duration": 23,
+      "skillLevel": "Principiante",
+      "IsGroupSession": false,
+      "notes": ""
+    }
+  ]
+}
